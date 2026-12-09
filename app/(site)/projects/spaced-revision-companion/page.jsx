@@ -250,6 +250,7 @@ export default function CaseStudyRevisit() {
   <p className="logline">Interview #1 done → prototype updated to v0.2: plain-language grade hints added (students misread Again/Hard/Good); mastery framing reinforced after the #1 churn signal proved emotional (register users quit of demotivation, not time).</p>
   <p className="logline">Batch #1 complete — 10 interviews, N locked. 1 verbatim-captured, 9 batch-level; the capture gap is recorded and drives Round 2's process (live capture, small N, one sharp question).</p>
   <p className="logline">Dec 9 — Round 2 question locked (return experiment: no reminders, ~4-day window, streak read-out); prototype v0.3 ships streak persistence so returning days are countable per student device.</p>
+  <p className="logline">Deployed to production on Vercel — permanent URL live, immune to laptop sleeps. Round 2 handovers now use the deployed prototype link: any phone, any day, no external pressure.</p>
       <p className="logline">Week of Dec 7 — 2 student interviews · problem brief v1. <span className="todo">(this week)</span></p>
       <p className="logline">Week of Dec 14 — Synthesis: users, JTBD, success metrics; PRD v1.</p>
       <p className="logline">Week of Dec 21 — Wireframes + PRD v2. Week of Dec 28 — Prototype v1. Week of Jan 4 — Publish final.</p>
