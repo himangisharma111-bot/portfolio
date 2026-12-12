@@ -7,7 +7,7 @@ export default function CaseStudyRevisit() {
     <div className="doc">
       <a className="crumb" href="/">← Back to portfolio</a>
 
-      <div className="wip">📌 Case study #1 signed off (PRD v1.0) — grows further with each experiment round. Last updated: Week 3.</div>
+      <div className="wip">📌 Case study #1 signed off (PRD v1.0) - grows further with each experiment round. Last updated: Week 3.</div>
 
       <h1>Recall: a spaced-revision companion for NEET aspirants</h1>
       <p className="lead">
