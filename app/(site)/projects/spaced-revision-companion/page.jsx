@@ -7,7 +7,7 @@ export default function CaseStudyRevisit() {
     <div className="doc">
       <a className="crumb" href="/">← Back to portfolio</a>
 
-      <div className="wip">🚧 Work in progress - this page grows weekly. Last updated: end of Week 2.</div>
+      <div className="wip">📌 Case study #1 signed off (PRD v1.0) — grows further with each experiment round. Last updated: Week 3.</div>
 
       <h1>Recall: a spaced-revision companion for NEET aspirants</h1>
       <p className="lead">
@@ -33,7 +33,7 @@ export default function CaseStudyRevisit() {
           </tr>
           <tr>
             <th className="w-tn">Status</th>
-            <td>Week 2 of a 6-week build. Research: batch of 10 user interviews + a pre-registered Round 2 return experiment. Verdict on first real data: 3/3 unprompted returns → <b>GO</b>; PRD v1 next.</td>
+            <td>Week 2 of a 6-week build. Research: batch of 10 user interviews + a pre-registered Round 2 return experiment. Verdict on first real data: 3/3 unprompted returns → <b>GO</b>; PRD v1.0 signed off; next: Round 3 with chip screenshots.</td>
           </tr>
         </tbody>
       </table>
@@ -102,7 +102,7 @@ export default function CaseStudyRevisit() {
         metrics: <a href="/docs/prd-recall-v1.md">PRD v1.0 - read the document</a>.)
       </p>
 
-      <h2>4 · The prototype - v0.1, built as a hypothesis</h2>
+      <h2>4 · The prototype (v0.4 today), built as a hypothesis</h2>
       <p>
         I built a clickable prototype <em>before</em> deep research so I could show it to students
         mid-interview and watch reactions to the core loop ("today's plan" and the grading moment are
@@ -118,7 +118,7 @@ export default function CaseStudyRevisit() {
       </div>
       <ul>
         <li>
-          <b>Designed &amp; built:</b> <span className="todo">Himangi Sharma</span> - flows, screens
+          <b>Designed &amp; built:</b> Himangi Sharma - flows, screens
           and interactions by me, from my own classroom insight.
         </li>
         <li><b>What v0.4 includes:</b> Today (daily plan), Session (attempt + grade + why), Mistake log, Progress - plus evidence-driven tweaks from Interview #1 (grading hints below the buttons), <b>streak persistence (v0.3):</b> the streak counts consecutive days a device returned and resets when a day is skipped, and <b>NEET-realism scoring (v0.4): +4 for correct, −1 for incorrect, 0 for unattempted, shown at the end of every session.</b></li>
@@ -128,7 +128,7 @@ export default function CaseStudyRevisit() {
       <h2>5 · Research plan (rounds 1-2 complete)</h2>
       <p>
         First batch: 10 interviews with my own students, using the past-behavior script - what students
-        <i> did</i> with old mistakes, not what they say they'd do. Full script in the{" "}
+        <i>did</i> with old mistakes, not what they say they'd do. Full script in the{" "}
         <a href="/docs/interview-script.md">research kit</a>.
       </p>
 
@@ -283,17 +283,15 @@ export default function CaseStudyRevisit() {
 
       <h2>9 · Build log</h2>
       <p className="logline">Week 1 - Concept chosen and scoped to Biology MVP; research kit prepared; prototype v0.1 built.</p>
-  <p className="logline">Interview #1 done → prototype updated to v0.2: plain-language grade hints added (students misread Again/Hard/Good); mastery framing reinforced after the #1 churn signal proved emotional (register users quit of demotivation, not time).</p>
-  <p className="logline">Batch #1 complete - 10 interviews, N locked. 1 verbatim-captured, 9 batch-level; the capture gap is recorded and drives Round 2's process (live capture, small N, one sharp question).</p>
-  <p className="logline">Week 2 - Return experiment locked (no reminders, ~4-day window, streak read-out); prototype v0.3 ships streak persistence so returning days are countable per student device.</p>
-  <p className="logline">Deployed to production on Vercel - permanent URL live, immune to laptop sleeps. Round 2 handovers now use the deployed prototype link: any phone, any day, no external pressure.</p>
-  <p className="logline">Week 2 - Round 2 read-out: 3/3 students returned on their own (no reminders), ~3-4 sessions each; grade-hint fix verified by all three; forced grading experienced as helpful - kept by design. Pre-registered criteria met → verdict: GO.</p>
-  <p className="logline">Week 2 - PRD v1.0 signed off after author review: grade wording confirmed (target students read it instantly), targets committed as set, and the Month-2 route reordered to pilot-first → partnership → store - the author's strategy call, with reasoning on record.</p>
-  <p className="logline">Week 2 - v0.4: NEET-realism scoring (+4 / −1 / 0) at the end of every session and on each verdict card; grade copy sharpened to students' own words ("barely got there, with some guesswork" · "I was sure about it"). Full improvement trail added to the case study as the iteration log.</p>
-  <p className="logline">Week 3 - v0.5 candidate from author review: one calm recovery line after every −1 ("no worries - every demotivation is motivation for your next step"), paired with the scheduled retry date so recovery comes with an action, not just a pep-talk.</p>
-      <p className="logline">Weeks 1-2 - 10 interviews done · problem brief v1 signed off.</p>
-      <p className="logline">Week 3 - PRD review pass + prototype v1 wireframe polish.</p>
-      <p className="logline">Weeks 4-6 - Round 3 chip-screenshot read-outs · distribution test on 10+ students · build decision at Month 2.</p>
+      <p className="logline">Week 1 - Interview #1 done → prototype updated to v0.2: plain-language grade hints added (students misread Again/Hard/Good); mastery framing reinforced after the #1 churn signal proved emotional (register users quit of demotivation, not time).</p>
+      <p className="logline">Weeks 1-2 - Batch #1 complete: 10 interviews, N locked. 1 verbatim-captured, 9 batch-level; the capture gap is recorded and drives Round 2's process (live capture, small N, one sharp question).</p>
+      <p className="logline">Week 2 - Return experiment locked (no reminders, ~4-day window, streak read-out); prototype v0.3 ships streak persistence so returning days are countable per student device.</p>
+      <p className="logline">Week 2 - Deployed to production on Vercel: permanent URL live, immune to laptop sleeps. Round 2 handovers ran entirely on the deployed link - any phone, any day, no reminders.</p>
+      <p className="logline">Week 2 - Round 2 read-out: 3/3 students returned on their own (no reminders), ~3-4 sessions each; grade-hint fix verified by all three; forced grading experienced as helpful - kept by design. Pre-registered criteria met → verdict: GO.</p>
+      <p className="logline">Week 2 - PRD v1.0 signed off after author review: grade wording confirmed (target students read it instantly), targets committed as set, and the Month-2 route reordered to pilot-first → partnership → store - the author's strategy call, with reasoning on record.</p>
+      <p className="logline">Week 2 - v0.4: NEET-realism scoring (+4 / −1 / 0) at the end of every session and on each verdict card; grade copy sharpened to students' own words ("barely got there, with some guesswork" · "I was sure about it"). Full improvement trail added to the case study as the iteration log.</p>
+      <p className="logline">Week 3 - v0.5 candidate from author review: one calm recovery line after every −1 ("no worries - every demotivation is motivation for your next step"), paired with the scheduled retry date so recovery comes with an action, not just a pep-talk.</p>
+      <p className="logline">Next - Round 3 chip-screenshot read-outs · distribution test on 10+ students · prototype v1 wireframe polish · build decision at Month 2.</p>
     </div>
   );
 }

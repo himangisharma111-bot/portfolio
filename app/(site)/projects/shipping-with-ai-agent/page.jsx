@@ -7,7 +7,7 @@ export default function CaseStudyAIAgent() {
     <div className="doc">
       <a className="crumb" href="/">← Back to portfolio</a>
 
-      <div className="wip">📘 Case study published — the practitioner's tool review is live, with the author's findings quoted verbatim. (Week 3.)</div>
+      <div className="wip">📘 Case study published - the practitioner's tool review is live, with the author's findings quoted verbatim. (Week 3.)</div>
 
       <h1>Shipping a product with an AI agent - a non-technical PM's field study</h1>
       <p className="lead">
@@ -86,7 +86,7 @@ export default function CaseStudyAIAgent() {
       </table>
       <p>
         <b>One-line version:</b> the agent compressed months of engineering into days; it made no product
-        decision in 12 days, and I reviewed nothing it decided - because it never decided.
+        decision in 12 days - every decision in these artifacts is mine.
       </p>
 
       <h2>3 · What shipped, with receipts</h2>
@@ -113,8 +113,8 @@ export default function CaseStudyAIAgent() {
           <b>The honesty test - that I almost failed.</b> Early on I asked the agent to write interview
           answers for students that weren't captured. The response was a refusal and a better process (honest
           scoping, real capture templates). Same day the agent suggested a fix I hadn't asked for, which was
-          right. <b>PM lesson: AI enforces process discipline if you design it to - and accepting that
-          correction was the point of the exercise.</b>
+          right. <b>PM lesson: an AI partner can enforce process discipline on you - if you design the
+          process for it to enforce. Accepting that correction was the point of the exercise.</b>
         </li>
         <li>
           <b>Measurement flakiness.</b> Verification checks flickered between "live" and "not live" - traced to
@@ -179,7 +179,7 @@ export default function CaseStudyAIAgent() {
       </p>
 
       <h2>7 · Build log</h2>
-      <p className="logline">Week 3 — Section 5 published: the user's verbatim findings — the disappearing-analysis gap (agent reasoning vanishes when output arrives), the day-one vocabulary wall, the login-wall fear, the first-deploy delight - and her top-3 fixes, led by persistent reasoning logs.</p>
+      <p className="logline">Week 3 - Section 5 published: the user's verbatim findings - the disappearing-analysis gap (agent reasoning vanishes when output arrives), the day-one vocabulary wall, the login-wall fear, the first-deploy delight - and her top-3 fixes, led by persistent reasoning logs.</p>
     </div>
   );
 }

@@ -42,13 +42,14 @@ export default function CaseStudySwiggyZomato() {
       <p>
         A single-product teardown shows you <i>one company's logic</i>. A comparative teardown shows you the
         <i> category's logic</i>: where competitors converged (features users now take for granted), where they
-        deliberately diverged (each one's bet on the future), and what <strong>neither</strong> has built -
-        because convergence across two giants is the best evidence something is genuinely missing from the market.
+        <i>the category's logic</i>: where competitors converged (features users now take for granted), where
+        they deliberately diverged (each one's bet on the future), and what <strong>neither</strong> has
+        built - because convergence across two giants is the best evidence something is genuinely missing from the market.
       </p>
       <p>
         My method, declared upfront: use <strong>both apps for the full cycle - search, order, pay, track, eat,
         complain</strong> - for 4 days of normal life, capturing notes at the moment of use (the capture discipline
-        I built in case study #1, applied here: <span className="todo">capture within minutes or lose the data</span>).
+        I built in case study #1, applied here: <i>capture within minutes or lose the data</i>).
       </p>
 
       <h2>2 · Business models: same plate, different kitchens</h2>
@@ -108,12 +109,12 @@ export default function CaseStudySwiggyZomato() {
           <tr>
             <td>Search &amp; discovery</td>
             <td>Ads vs organic results (count sponsored listings above the fold); filter quality; dish vs restaurant search</td>
-            <td><span className="todo">Field notes in progress - Week 3</span></td>
+            <td><span className="todo">Not completed in this round - future study</span></td>
           </tr>
           <tr>
             <td>Cart &amp; checkout</td>
             <td>Fee transparency (itemised? surge disclosed upfront?); group ordering; schedule-ahead support</td>
-            <td><span className="todo">In progress</span></td>
+            <td><span className="todo">Not completed in this round - future study</span></td>
           </tr>
           <tr>
             <td>Live tracking &amp; ETA honesty</td>
@@ -128,7 +129,7 @@ export default function CaseStudySwiggyZomato() {
           <tr>
             <td>Post-order loop</td>
             <td>Do they learn my preferences for MY benefit - or only to sell me better ads?</td>
-            <td><span className="todo">In progress</span></td>
+            <td><span className="todo">Not completed in this round - future study</span></td>
           </tr>
         </tbody>
       </table>
@@ -146,9 +147,9 @@ export default function CaseStudySwiggyZomato() {
       </p>
       <p>
         <b>The failure experience</b> (complaint filed the same evening): support bot first; on "issue not
-        resolved", a human representative was queued - <b>~8 minutes of waiting</b>; the agent's resolution:
-        "we cannot do anything in such issues as these are in the hands of restaurants" - and the chat was
-        <b> closed from their end</b>.
+        resolved", a human representative was queued - <b>~8 minutes of waiting</b>; the representative's
+        final word: "we cannot do anything in such issues as these are in the hands of restaurants" - and
+        the chat was <b>closed from their end</b>.
       </p>
       <p>
         <b>Author's field observation (PM lens):</b> an 8-minute support queue is already customer-hostile at the
