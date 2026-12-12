@@ -75,7 +75,7 @@ const INITIAL_CARDS = [
     q: "Carboxylation in the Calvin cycle is catalysed by:",
     opts: ["PEP case", "RuBisCO", "RuBP decarboxylase", "ATP synthase"],
     ans: 1,
-    why: "RuBisCO — most abundant protein on Earth. PEP case does the C₄/Hatch–Slack fixation: a classic NEET trap.",
+    why: "RuBisCO - most abundant protein on Earth. PEP case does the C₄/Hatch-Slack fixation: a classic NEET trap.",
   },
   {
     id: 7,
@@ -102,7 +102,7 @@ const INITIAL_CARDS = [
 const LOGS_AFTER_TEST = [
   { topic: "Genetics", src: "AT-13 · Q7", st: ["p-due", "Due today"] },
   { topic: "Cell Biology", src: "AT-13 · Q19", st: ["p-due", "Due today"] },
-  { topic: "Human Reproduction", src: "AT-12 · Q28", st: ["p-mov", "Lapsed ×2 — requeued"] },
+  { topic: "Human Reproduction", src: "AT-12 · Q28", st: ["p-mov", "Lapsed ×2 - requeued"] },
   { topic: "Plant Kingdom", src: "AT-12 · Q3", st: ["p-mas", "Mastered ✓"] },
   { topic: "Respiration", src: "AT-11 · Q16", st: ["p-mov", "Scheduled Dec 9"] },
   { topic: "Photosynthesis", src: "AT-10 · Q21", st: ["p-mas", "Mastered ✓"] },
@@ -113,7 +113,7 @@ const LOGS_ALL = LOGS_AFTER_TEST.concat([
   { topic: "Anatomy of Flowering Plants", src: "AT-8 · Q2", st: ["p-mas", "Mastered ✓"] },
   { topic: "Breathing & Exchange", src: "AT-7 · Q33", st: ["p-mov", "Scheduled Dec 10"] },
   { topic: "Cell Cycle", src: "AT-6 · Q8", st: ["p-mas", "Mastered ✓"] },
-  { topic: "Structural Org. in Animals", src: "AT-5 · Q15", st: ["p-mov", "Lapsed ×1 — requeued"] },
+  { topic: "Structural Org. in Animals", src: "AT-5 · Q15", st: ["p-mov", "Lapsed ×1 - requeued"] },
 ]);
 
 function statePill(c) {
@@ -169,7 +169,7 @@ export default function PrototypePage() {
   const current = session ? cards[session.i] : null;
   const todayDate = "MONDAY · " + fmt(BASE).toUpperCase();
   const keys = ["a", "b", "c", "d"];
-  const streakLabel = streak === 0 ? "🌱 Day 1 — streak starts now" : streak === 1 ? "🔥 1-day streak" : "🔥 " + streak + "-day streak";
+  const streakLabel = streak === 0 ? "🌱 Day 1 - streak starts now" : streak === 1 ? "🔥 1-day streak" : "🔥 " + streak + "-day streak";
 
   function markSessionDone() {
     const todayKey = new Date().toDateString();
@@ -274,7 +274,7 @@ export default function PrototypePage() {
         <div className="center">
           <span className="badge-line">Interactive prototype · v0.4</span>
         </div>
-        <h1>Recall — spaced revision for test mistakes</h1>
+        <h1>Recall - spaced revision for test mistakes</h1>
         <p className="sub">Hypothesis build for user research · MVP scoped to NEET Biology · not production UI</p>
 
         <div className="phone">
@@ -300,7 +300,7 @@ export default function PrototypePage() {
                   </div>
                   {finished && summary ? (
                     <div className="summary-banner">
-                      {summary.good + summary.mastered >= 6 ? "🎯" : "🧠"} Session done —{" "}
+                      {summary.good + summary.mastered >= 6 ? "🎯" : "🧠"} Session done -{" "}
                       <b>{summary.correct * 4 - summary.wrong} marks</b> ({summary.correct} × +4 · {summary.wrong} × −1) ·{" "}
                       {summary.mastered} mastered · {summary.again} requeued. NEET-style: +4 correct, −1 wrong, 0 unanswered.
                     </div>
@@ -336,7 +336,7 @@ export default function PrototypePage() {
                     );
                   })}
                 </div>
-                <p className="foot-note">Log tonight's AT-13 mistakes — they join tomorrow's queue.</p>
+                <p className="foot-note">Log tonight's AT-13 mistakes - they join tomorrow's queue.</p>
               </section>
             ) : null}
 
@@ -370,7 +370,7 @@ export default function PrototypePage() {
                   <div className="mini-h">✎ Log a mistake · ~30 sec</div>
                   <div className="mini-s">Tap to simulate logging one wrong question from today's test.</div>
                   <button className="btn ghost" disabled={demoLogged} onClick={logDemo}>
-                    {demoLogged ? "✓ Logged — scheduled at 1 / 3 / 7 / 21 days" : "+ Log 1 mistake from AT-13"}
+                    {demoLogged ? "✓ Logged - scheduled at 1 / 3 / 7 / 21 days" : "+ Log 1 mistake from AT-13"}
                   </button>
                 </div>
               </section>
@@ -466,7 +466,7 @@ export default function PrototypePage() {
                         <button className="g-good" onClick={() => grade(2)}>Good</button>
                       </div>
                       <div className="grade-hint">
-                        Again — I couldn't answer it · Hard — barely got there, with some guesswork · Good — I was sure about it
+                        Again - I couldn't answer it · Hard - barely got there, with some guesswork · Good - I was sure about it
                       </div>
                     </>
                   ) : null}
@@ -489,7 +489,7 @@ export default function PrototypePage() {
         </div>
 
         <p className="sub try">
-          Try it: <b>Start session → attempt a card → grade it</b> — the schedules on Today move as you grade.
+          Try it: <b>Start session → attempt a card → grade it</b> - the schedules on Today move as you grade.
         </p>
       </div>
     </main>

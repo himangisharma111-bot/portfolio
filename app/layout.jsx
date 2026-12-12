@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Himangi Sharma — Product Management Portfolio",
+  title: "Himangi Sharma - Product Management Portfolio",
   description:
     "Case studies built the honest way: real user research, written PRDs, and interactive prototypes.",
 };

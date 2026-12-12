@@ -1,4 +1,4 @@
-# Product Portfolio — Next.js
+# Product Portfolio - Next.js
 
 ## Run locally (first time)
 ```
@@ -16,13 +16,13 @@ npm run dev
 
 ## Structure
 ```
-app/(site)                        — home + case-study pages (nav & footer wrap around them)
-  app/(site)/page.jsx             — home
-  app/(site)/projects/.../page.jsx — case study #1 (Revisit)
-app/prototype                     — interactive prototype (own full-screen layout)
-public/docs                       — research kit (interview script, problem brief)
-app/globals.css                   — site-wide styles
-app/prototype/prototype.css       — prototype styles (namespaced under .proto)
+app/(site)                        - home + case-study pages (nav & footer wrap around them)
+  app/(site)/page.jsx             - home
+  app/(site)/projects/.../page.jsx - case study #1 (Revisit)
+app/prototype                     - interactive prototype (own full-screen layout)
+public/docs                       - research kit (interview script, problem brief)
+app/globals.css                   - site-wide styles
+app/prototype/prototype.css       - prototype styles (namespaced under .proto)
 ```
 
 ## Adding case study #2 (Week 7+)

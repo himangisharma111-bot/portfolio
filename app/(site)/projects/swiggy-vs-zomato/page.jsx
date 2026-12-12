@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Case study: Swiggy vs Zomato — comparative teardown",
+  title: "Case study: Swiggy vs Zomato - comparative teardown",
 };
 
 export default function CaseStudySwiggyZomato() {
@@ -7,11 +7,11 @@ export default function CaseStudySwiggyZomato() {
     <div className="doc">
       <a className="crumb" href="/">← Back to portfolio</a>
 
-      <div className="wip">📘 Case study published — desk research, 5 field captures, synthesis and PM recommendations live. (Week 3 of the portfolio build.)</div>
+      <div className="wip">📘 Case study published - desk research, 5 field captures, synthesis and PM recommendations live. (Week 3 of the portfolio build.)</div>
 
       <h1>Swiggy vs Zomato: two doors into the same kitchen</h1>
       <p className="lead">
-        A comparative teardown of India's two food-delivery giants — what they optimize for, where
+        A comparative teardown of India's two food-delivery giants - what they optimize for, where
         they genuinely differ, and the gaps both leave open. Written from public information plus
         my own dual-usage field notes, recorded the honest way: observation first, opinions second.
       </p>
@@ -21,11 +21,11 @@ export default function CaseStudySwiggyZomato() {
         <tbody>
           <tr>
             <th className="w-tn">The format</th>
-            <td>A head-to-head teardown: same flows, run on both apps, compared side by side — closing with a gap analysis of features <i>neither</i> has built.</td>
+            <td>A head-to-head teardown: same flows, run on both apps, compared side by side - closing with a gap analysis of features <i>neither</i> has built.</td>
           </tr>
           <tr>
             <th className="w-tn">The products</th>
-            <td>Swiggy (est. 2014, Bengaluru — food delivery + Instamart quick-commerce) and Zomato (est. 2008, Gurugram — discovery-first origin, food delivery + Blinkit, operating as Eternal Limited since its 2025 rename).</td>
+            <td>Swiggy (est. 2014, Bengaluru - food delivery + Instamart quick-commerce) and Zomato (est. 2008, Gurugram - discovery-first origin, food delivery + Blinkit, operating as Eternal Limited since its 2025 rename).</td>
           </tr>
           <tr>
             <th className="w-tn">My role</th>
@@ -42,12 +42,12 @@ export default function CaseStudySwiggyZomato() {
       <p>
         A single-product teardown shows you <i>one company's logic</i>. A comparative teardown shows you the
         <i> category's logic</i>: where competitors converged (features users now take for granted), where they
-        deliberately diverged (each one's bet on the future), and what <strong>neither</strong> has built —
+        deliberately diverged (each one's bet on the future), and what <strong>neither</strong> has built -
         because convergence across two giants is the best evidence something is genuinely missing from the market.
       </p>
       <p>
-        My method, declared upfront: use <strong>both apps for the full cycle — search, order, pay, track, eat,
-        complain</strong> — for 4 days of normal life, capturing notes at the moment of use (the capture discipline
+        My method, declared upfront: use <strong>both apps for the full cycle - search, order, pay, track, eat,
+        complain</strong> - for 4 days of normal life, capturing notes at the moment of use (the capture discipline
         I built in case study #1, applied here: <span className="todo">capture within minutes or lose the data</span>).
       </p>
 
@@ -62,7 +62,7 @@ export default function CaseStudySwiggyZomato() {
           <tr>
             <td>Core: marketplace</td>
             <td>Commission per order + delivery fees + surge/weather fees + restaurant ads</td>
-            <td>Same core engine — commissions, delivery fees, advertised listings</td>
+            <td>Same core engine - commissions, delivery fees, advertised listings</td>
           </tr>
           <tr>
             <td>Membership</td>
@@ -71,12 +71,12 @@ export default function CaseStudySwiggyZomato() {
           </tr>
           <tr>
             <td>Bet on the next wave</td>
-            <td><b>Instamart</b> — 10-20 minute groceries (dark-store network)</td>
-            <td><b>Blinkit</b> — acquired 2022; now a headline growth engine of the parent</td>
+            <td><b>Instamart</b> - 10-20 minute groceries (dark-store network)</td>
+            <td><b>Blinkit</b> - acquired 2022; now a headline growth engine of the parent</td>
           </tr>
           <tr>
             <td>Other bets</td>
-            <td>Dineout (acquired 2024 — dining-out reservations)</td>
+            <td>Dineout (acquired 2024 - dining-out reservations)</td>
             <td>District (going-out app: events, movies, dining) · Hyperpure (B2B supply to restaurants)</td>
           </tr>
           <tr>
@@ -89,10 +89,10 @@ export default function CaseStudySwiggyZomato() {
       <p className="logline">
         <b>PM reading of the table:</b> both companies are racing to own "everything between you and food."
         When two market leaders make identical strategic bets, the differentiator that matters next is not features
-        everyone copies — it's the gaps <i>neither sees as revenue</i> (section 7).
+        everyone copies - it's the gaps <i>neither sees as revenue</i> (section 7).
       </p>
 
-      <h2>3 · Same flows, run on both — the field study</h2>
+      <h2>3 · Same flows, run on both - the field study</h2>
       <p>
         Both apps pass nearly identical flows. The interesting data lives in how each handles the
         <i> edges</i>: peak-hour ETAs, wrong addresses, refunds, customer service, and the moment something
@@ -108,7 +108,7 @@ export default function CaseStudySwiggyZomato() {
           <tr>
             <td>Search &amp; discovery</td>
             <td>Ads vs organic results (count sponsored listings above the fold); filter quality; dish vs restaurant search</td>
-            <td><span className="todo">Field notes in progress — Week 3</span></td>
+            <td><span className="todo">Field notes in progress - Week 3</span></td>
           </tr>
           <tr>
             <td>Cart &amp; checkout</td>
@@ -118,16 +118,16 @@ export default function CaseStudySwiggyZomato() {
           <tr>
             <td>Live tracking &amp; ETA honesty</td>
             <td>Promise vs reality on peak-hour orders (promised time vs delivered time, recorded per order)</td>
-            <td>Early data: Swiggy over-promised (30–35 → ~40); Zomato's wider band landed in-range</td>
+            <td>Early data: Swiggy over-promised (30-35 → ~40); Zomato's wider band landed in-range</td>
           </tr>
           <tr>
             <td>When it goes wrong</td>
             <td>Wrong/missing item, refund speed, chat quality, how each app treats the "angry at 9pm" user</td>
-            <td>Swiggy: 2 runs — failure deflected to restaurant + refund-as-coupon; Zomato: email-only deflection, no human reached. Platform ownership missing on both sides</td>
+            <td>Swiggy: 2 runs - failure deflected to restaurant + refund-as-coupon; Zomato: email-only deflection, no human reached. Platform ownership missing on both sides</td>
           </tr>
           <tr>
             <td>Post-order loop</td>
-            <td>Do they learn my preferences for MY benefit — or only to sell me better ads?</td>
+            <td>Do they learn my preferences for MY benefit - or only to sell me better ads?</td>
             <td><span className="todo">In progress</span></td>
           </tr>
         </tbody>
@@ -136,41 +136,41 @@ export default function CaseStudySwiggyZomato() {
       <h2>4 · Early field observations (raw, captured at point of use)</h2>
       <p className="logline">
         Rule from case study #1 applies: capture within minutes of the moment. Entries below are
-        reproduced with the author's original wording — facts first, feelings second.
+        reproduced with the author's original wording - facts first, feelings second.
       </p>
 
-      <h3>Field entry 1 — Swiggy, peak-hour order (+ the failure test, triggered organically)</h3>
+      <h3>Field entry 1 - Swiggy, peak-hour order (+ the failure test, triggered organically)</h3>
       <p>
-        8:41 pm · red sauce pasta + veg sandwich. Promised <b>30–35 min</b>, delivered in <b>~40 min</b>.
+        8:41 pm · red sauce pasta + veg sandwich. Promised <b>30-35 min</b>, delivered in <b>~40 min</b>.
         Checkout showed <b>₹135 in fees, no surprise charges</b>; discount coupon applied. Taste below par for the pasta.
       </p>
       <p>
         <b>The failure experience</b> (complaint filed the same evening): support bot first; on "issue not
-        resolved", a human representative was queued — <b>~8 minutes of waiting</b>; the agent's resolution:
-        "we cannot do anything in such issues as these are in the hands of restaurants" — and the chat was
+        resolved", a human representative was queued - <b>~8 minutes of waiting</b>; the agent's resolution:
+        "we cannot do anything in such issues as these are in the hands of restaurants" - and the chat was
         <b> closed from their end</b>.
       </p>
       <p>
         <b>Author's field observation (PM lens):</b> an 8-minute support queue is already customer-hostile at the
         highest-emotion moment of a food order. Worse, the deflection is broken customer logic:
-        <i> "as a consumer ordering through a third-party app, I file the complaint in that app — I'm least
+        <i> "as a consumer ordering through a third-party app, I file the complaint in that app - I'm least
         bothered about the restaurant's dealings behind it; I rely on Swiggy for resolution."</i> The resolution
         duty belongs to the platform, which can recover costs from the restaurant off-stage. Deflection
         language should never reach the user.
       </p>
 
-      <h3>Field entry 2 — Zomato, peak-hour order</h3>
+      <h3>Field entry 2 - Zomato, peak-hour order</h3>
       <p>
-        8:37 pm · sweet corn &amp; paneer pizza. Promised 40–45 min, arrived 9:04 — <b>within the band</b>.
-        No fee surprises. Friction: the pizza was <b>not cut into slices</b> — small, daily, exactly the kind of
+        8:37 pm · sweet corn &amp; paneer pizza. Promised 40-45 min, arrived 9:04 - <b>within the band</b>.
+        No fee surprises. Friction: the pizza was <b>not cut into slices</b> - small, daily, exactly the kind of
         detail users notice and neither app's post-order flow asks about.
       </p>
 
-      <h3>Field entry 3 — Zomato, an earlier order (before this study)</h3>
+      <h3>Field entry 3 - Zomato, an earlier order (before this study)</h3>
       <p>
-        A prior order (Maggi, UPI payment) never arrived — yet the app status flipped to <b>"Delivered"</b>.
+        A prior order (Maggi, UPI payment) never arrived - yet the app status flipped to <b>"Delivered"</b>.
         The delivery partner had <b>blocked</b> the author's calls; the restaurant didn't answer; support's
-        stance: "the order shows delivered; if you have a problem, mail us within 24 hours." The mail was sent —
+        stance: "the order shows delivered; if you have a problem, mail us within 24 hours." The mail was sent -
         <i> "still it was of no use. They didn't accept that it was not delivered."</i>
       </p>
       <p>
@@ -179,88 +179,88 @@ export default function CaseStudySwiggyZomato() {
         record.
       </p>
 
-      <h3>Field entry 4 — Swiggy, second failure test: the refund that wasn't</h3>
+      <h3>Field entry 4 - Swiggy, second failure test: the refund that wasn't</h3>
       <p>
         Ordered bhindi fry sabzi; received a different dry-fry thali. Help-desk outcome: a generalized coupon of
-        roughly the same order value — usable anywhere on Swiggy, <b>but with only 7-day validity</b>.
+        roughly the same order value - usable anywhere on Swiggy, <b>but with only 7-day validity</b>.
       </p>
       <p>
         Applied on the next order: the coupon redeemed, but the <b>effective post-coupon price barely moved</b>
-        from the item's normal listed price. The credit's face value got eaten by inflated menu pricing — so a
+        from the item's normal listed price. The credit's face value got eaten by inflated menu pricing - so a
         "full refund coupon" felt, in the user's pocket, like a small discount off a higher price.
       </p>
       <p>
         <b>PM lens:</b> compensation is a product surface, not a support cost. A time-boxed coupon measured
-        against inflated menu bases is not restitution — it's a re-acquisition coupon wearing a refund's clothes.
-        The author's felt refund rounded to almost zero — and trust follows felt value, not face value. Instant,
+        against inflated menu bases is not restitution - it's a re-acquisition coupon wearing a refund's clothes.
+        The author's felt refund rounded to almost zero - and trust follows felt value, not face value. Instant,
         flat credit (or refund to the original payment method) for quality failures would cost little more and
         feel nothing alike.
       </p>
 
-      <h3>Field entry 5 — Zomato, the support channel that never opens</h3>
+      <h3>Field entry 5 - Zomato, the support channel that never opens</h3>
       <p>
-        Every complaint attempt follows one script: "sorry for the inconvenience — please mail us." The mail
+        Every complaint attempt follows one script: "sorry for the inconvenience - please mail us." The mail
         channel answers late or never. Author's line for the record: <i>"Zomato is giving discounts, coupon
-        codes — but it is not working properly over support."</i>
+        codes - but it is not working properly over support."</i>
       </p>
       <p>
         <b>PM lens:</b> both giants run flawless discount machinery at checkout and starved support channels the
-        moment something breaks. Discounts protect <i>acquisition</i>; support protects <i>retention</i> — and the
+        moment something breaks. Discounts protect <i>acquisition</i>; support protects <i>retention</i> - and the
         second surface has been left unpriced. In this study's data: Swiggy at least reaches a human (eight
         minutes, then a denial); Zomato never reaches anyone at all. Neither takes ownership as the platform.
       </p>
 
       <h2>5 · Gap analysis: what NEITHER has built</h2>
       <p>
-        Declared as <b>hypotheses</b> — each one gets field-tested during the study before I'll stand behind it.
+        Declared as <b>hypotheses</b> - each one gets field-tested during the study before I'll stand behind it.
         (Case study #1's rule: pre-register, then verify.)
       </p>
       <ol>
         <li>
           <b>The peak-hour honesty layer.</b> Both apps quote optimistic ETAs and bury surge fees late in checkout.
-          Feature proposal: a probability band ("Friday 9pm delivery: ~45 min ± 10, surge ₹25 — shown before you
-          build the cart") — trading a short-term conversion dip for long-term trust. Neither has dared, because
+          Feature proposal: a probability band ("Friday 9pm delivery: ~45 min ± 10, surge ₹25 - shown before you
+          build the cart") - trading a short-term conversion dip for long-term trust. Neither has dared, because
           ads and surge are monetization; honesty is not.
         </li>
         <li>
-          <b>The user-owned preference engine.</b> Both platforms learn enormous amounts about me — and spend it
+          <b>The user-owned preference engine.</b> Both platforms learn enormous amounts about me - and spend it
           almost entirely on <i>their</i> monetization (sponsored listings shaped by my behavior). Missing: the
-          "for me" loop — persistent diet/allergy profiles that actually filter menus, and a personal memory of
+          "for me" loop - persistent diet/allergy profiles that actually filter menus, and a personal memory of
           my failures ("never order biryani from X at 9pm on a Friday"). Data spent on the user, not just the ad
           marketplace.
         </li>
         <li>
           <b>Routine baskets &amp; meal planning.</b> Weekly staples are re-ordered from scratch every time.
           Missing: a scheduled recurring basket ("same 6 items every Monday evening") and a light meal-planning
-          view tying the week's dinners to one checkout. Quick-commerce's dark stores make this cheap to build —
+          view tying the week's dinners to one checkout. Quick-commerce's dark stores make this cheap to build -
           neither has made it central.
         </li>
       </ol>
       <p className="todo">
         Verification plan: each gap gets checked inside the field study (does an equivalent feature already
         exist? does my observation hold across both apps?) and the section above gets rewritten with the
-        surviving set — plus anything the field study surfaces that my desk list missed.
+        surviving set - plus anything the field study surfaces that my desk list missed.
       </p>
 
       <h2>6 · If I were the PM</h2>
-      <h3>Top 3 — if I were the PM</h3>
+      <h3>Top 3 - if I were the PM</h3>
       <ol>
-        <li><b>Platform owns resolution — never defect to the restaurant.</b> The contract is with the app; the user should never hear "restaurants' issue." Refunds resolve on-platform and are recovered from restaurants off-stage. For money-loss cases (undelivered items, payment debited): a live human inside <b>2 minutes</b> — eight-minute queues at the highest-emotion moment convert angry users into churned ones.</li>
-        <li><b>Fair, transparent recovery: instant credit for valid complaints — fraud handled off-stage.</b> Quality failures get instant credit at face value (or refund to the original payment method): no expiry pressure, no pricing games that can eat a credit's value, no discounting off inflated menu bases. Frequency data drives <i>internal</i> goodwill tiers and fake-complaint red-zones — never the user-visible refund itself. The same failure gets the same refund for every customer; loyalty earns extras, not justice.</li>
-        <li><b>Spend on the recovery surface what you spend on coupons.</b> Both giants run flawless discount machinery at checkout and starve the moment of recovery. The "for me" preference loop (diet/allergy profiles that actually filter menus) and a peak-hour honesty layer are cheap on modern stacks — unbuilt because recovery isn't priced into the org. Price it.</li>
+        <li><b>Platform owns resolution - never defect to the restaurant.</b> The contract is with the app; the user should never hear "restaurants' issue." Refunds resolve on-platform and are recovered from restaurants off-stage. For money-loss cases (undelivered items, payment debited): a live human inside <b>2 minutes</b> - eight-minute queues at the highest-emotion moment convert angry users into churned ones.</li>
+        <li><b>Fair, transparent recovery: instant credit for valid complaints - fraud handled off-stage.</b> Quality failures get instant credit at face value (or refund to the original payment method): no expiry pressure, no pricing games that can eat a credit's value, no discounting off inflated menu bases. Frequency data drives <i>internal</i> goodwill tiers and fake-complaint red-zones - never the user-visible refund itself. The same failure gets the same refund for every customer; loyalty earns extras, not justice.</li>
+        <li><b>Spend on the recovery surface what you spend on coupons.</b> Both giants run flawless discount machinery at checkout and starve the moment of recovery. The "for me" preference loop (diet/allergy profiles that actually filter menus) and a peak-hour honesty layer are cheap on modern stacks - unbuilt because recovery isn't priced into the org. Price it.</li>
       </ol>
       <p className="logline">
         Every recommendation traces to field evidence: (1) Swiggy's bot → 8-min human wait → deflection; (2) the
-        refund-as-coupon case — 7-day validity, face value eaten by inflated menu pricing; (3) Zomato's email-only
-        channel — "discounts work, support doesn't."
+        refund-as-coupon case - 7-day validity, face value eaten by inflated menu pricing; (3) Zomato's email-only
+        channel - "discounts work, support doesn't."
       </p>
 
       <h2>7 · Build log</h2>
-      <p className="logline">Week 3 — Comparative teardown opened: format set (dual-usage field study), business-model research published, 3 gap hypotheses pre-registered; prototype v0.4 of Recall stays live alongside.</p>
-      <p className="logline">Week 3 — first captures landed: Swiggy failure test triggered organically (bot → ~8-min human wait → deflection to restaurant) — recorded with the author's PM observation; Zomato ETA landed in-band; an earlier undelivered-order case added.</p>
-  <p className="logline">Week 3 — captures 4–5 filed: Swiggy's refund-as-coupon (generalized coupon, but 7-day validity, and its face value eaten by inflated menu pricing ≈ zero felt restitution); Zomato's email-only deflection — "discounts work, support doesn't." The platform-owns-resolution hypothesis is now backed by both apps.</p>
-  <p className="logline">Week 3 — Field study closed (5 captures). Synthesis published: "If I were the PM" top-3 — platform-owns-resolution, fair transparent recovery, priced recovery surface. Case study #2 final.</p>
-      <p className="logline">Weeks 4–5 — Synthesis: flow-by-flow comparison, surviving gaps, "If I were the PM" top-3; case study published final.</p>
+      <p className="logline">Week 3 - Comparative teardown opened: format set (dual-usage field study), business-model research published, 3 gap hypotheses pre-registered; prototype v0.4 of Recall stays live alongside.</p>
+      <p className="logline">Week 3 - first captures landed: Swiggy failure test triggered organically (bot → ~8-min human wait → deflection to restaurant) - recorded with the author's PM observation; Zomato ETA landed in-band; an earlier undelivered-order case added.</p>
+  <p className="logline">Week 3 - captures 4-5 filed: Swiggy's refund-as-coupon (generalized coupon, but 7-day validity, and its face value eaten by inflated menu pricing ≈ zero felt restitution); Zomato's email-only deflection - "discounts work, support doesn't." The platform-owns-resolution hypothesis is now backed by both apps.</p>
+  <p className="logline">Week 3 - Field study closed (5 captures). Synthesis published: "If I were the PM" top-3 - platform-owns-resolution, fair transparent recovery, priced recovery surface. Case study #2 final.</p>
+      <p className="logline">Weeks 4-5 - Synthesis: flow-by-flow comparison, surviving gaps, "If I were the PM" top-3; case study published final.</p>
     </div>
   );
 }

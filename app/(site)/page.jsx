@@ -7,7 +7,7 @@ export default function Home() {
           <h1>Himangi Sharma</h1>
           <p className="lede">
             Biology faculty at Allen, M.Sc Biotech from VIT Vellore. I design for users I actually
-            understand — starting with the thousands of NEET aspirants I teach — and every case study
+            understand - starting with the thousands of NEET aspirants I teach - and every case study
             here is built the honest way: real user research, a written PRD, and a clickable prototype.
           </p>
           <a className="btn primary" href="/projects/spaced-revision-companion">
@@ -28,7 +28,7 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <h2>Case studies</h2>
-            <span className="section-sub">Built publicly, one by one — see each page's build log</span>
+            <span className="section-sub">Built publicly, one by one - see each page's build log</span>
           </div>
 
           <div className="grid">
@@ -36,9 +36,9 @@ export default function Home() {
               <div className="thumb">⚡</div>
               <div>
                 <span className="badge live">Live · Verdict: GO · PRD signed off</span>
-                <h3>Recall — a spaced-revision companion for NEET aspirants</h3>
+                <h3>Recall - a spaced-revision companion for NEET aspirants</h3>
                 <p>
-                  Test mistakes get revised once, if ever — so I designed the app that schedules every
+                  Test mistakes get revised once, if ever - so I designed the app that schedules every
                   mistake for a spaced re-test. Researched with 10 real users, prototyped through 4
                   experiment-driven versions, verified with a no-reminder return study (3/3 returned on
                   their own), and closed with a signed-off PRD. Deployed live.
@@ -57,8 +57,8 @@ export default function Home() {
 
             <div className="card">
               <span className="badge live">Published · Teardown complete</span>
-              <h3>Swiggy vs Zomato — a comparative teardown</h3>
-              <p>Case study #2 proves range outside my domain: India's two food-delivery giants compared flow-by-flow — business models, fee transparency, ETA honesty — closing with a gap analysis of what both are missing, and the author's PM recommendations.</p>
+              <h3>Swiggy vs Zomato - a comparative teardown</h3>
+              <p>Case study #2 proves range outside my domain: India's two food-delivery giants compared flow-by-flow - business models, fee transparency, ETA honesty - closing with a gap analysis of what both are missing, and the author's PM recommendations.</p>
               <div className="meta">
                 <span className="chip">Comparative teardown</span>
                 <span className="chip">Field study</span>
@@ -72,7 +72,7 @@ export default function Home() {
             <div className="card ghost-card">
               <span className="badge soon">Coming · Week 9</span>
               <h3>SQL product analytics</h3>
-              <p>Funnel, retention and cohort analysis on a real e-commerce dataset — written like a PM, not an analyst.</p>
+              <p>Funnel, retention and cohort analysis on a real e-commerce dataset - written like a PM, not an analyst.</p>
             </div>
           </div>
         </div>
@@ -83,7 +83,7 @@ export default function Home() {
           <div className="about">
             <h2 className="mb-20">About</h2>
             <p>
-              I've spent my teaching career making complex biology learnable — structuring, sequencing,
+              I've spent my teaching career making complex biology learnable - structuring, sequencing,
               and drilling thousands of students through one of India's toughest exams at Allen. Somewhere
               along the way I realized the part of teaching I love most is the <em>product-shaped</em> part:
               understanding why students struggle at specific points, deciding what to fix first, and
@@ -91,7 +91,7 @@ export default function Home() {
             </p>
             <p>
               I'm now pivoting that muscle into product management. I'm not coming from code, and I don't
-              pretend to — I'm coming from deep domain empathy, from talking to users every single day,
+              pretend to - I'm coming from deep domain empathy, from talking to users every single day,
               and from a deliberate program of PM craft: discovery research, PRDs, data fluency (SQL),
               and strategy analysis. This portfolio is proof of that program.
             </p>
@@ -116,7 +116,7 @@ export default function Home() {
               <li>
                 <b>Currently building</b>
                 <br />
-                Recall — case study #1
+                Recall - case study #1
               </li>
               <li>
                 <b>Learning now</b>

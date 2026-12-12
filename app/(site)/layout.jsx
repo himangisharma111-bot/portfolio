@@ -1,7 +1,7 @@
 import "./../globals.css";
 
 export const metadata = {
-  title: "Himangi Sharma — Product Management Portfolio",
+  title: "Himangi Sharma - Product Management Portfolio",
 };
 
 export default function SiteLayout({ children }) {
