@@ -3,12 +3,13 @@ export default function Home() {
     <>
       <header className="hero">
         <div className="wrap">
-          <span className="kicker">Aspiring Product Manager</span>
+          <span className="kicker">Product Practitioner - Research . Build . Ship</span>
           <h1>Himangi Sharma</h1>
           <p className="lede">
-            Biology faculty at Allen, M.Sc Biotech from VIT Vellore. I design for users I actually
-            understand - starting with the thousands of NEET aspirants I teach - and every case study
-            here is built the honest way: real user research, a written PRD, and a clickable prototype.
+            Biology faculty at Allen, M.Sc Biotech from VIT Vellore - now building products with
+            shipped proof instead of promises: two published case studies, a signed-off PRD, and a
+            live interactive prototype. Every artifact researched with real users, and everything
+            here is public.
           </p>
           <a className="btn primary" href="/projects/spaced-revision-companion">
             Read the first case study
