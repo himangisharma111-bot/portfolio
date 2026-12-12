@@ -1,0 +1,146 @@
+export const metadata = {
+  title: "Case study: shipping a product with an AI agent",
+};
+
+export default function CaseStudyAIAgent() {
+  return (
+    <div className="doc">
+      <a className="crumb" href="/">← Back to portfolio</a>
+
+      <div className="wip">📘 Case study published — the practitioner's review sections grow as usage notes come in. Last updated: Week 3.</div>
+
+      <h1>Shipping a product with an AI agent - a non-technical PM's field study</h1>
+      <p className="lead">
+        Can a PM with zero code ship a real product with an AI agent? For 12 days I ran that experiment
+        on myself: a Biology teacher with no technical background, one AI coding agent, and a target -
+        build and deploy a public product portfolio end to end. This case study documents what happened,
+        including the honest parts.
+      </p>
+
+      <h2>TL;DR</h2>
+      <table>
+        <tbody>
+          <tr>
+            <th className="w-tn">The human</th>
+            <td>Biology faculty, M.Sc Biotech, zero technical skills. Owned every problem choice, research call, metric, scope cut and decision.</td>
+          </tr>
+          <tr>
+            <th className="w-tn">The agent</th>
+            <td>An AI coding agent (via the OpenChamber desktop harness) - wrote the code, handled deployments, drafted documents at my direction.</td>
+          </tr>
+          <tr>
+            <th className="w-tn">What shipped</th>
+            <td>A Next.js portfolio deployed publicly, an interactive product prototype taken through v0.1 to v0.4, a signed-off PRD, and two complete case studies - all with a real commit history anyone can audit.</td>
+          </tr>
+          <tr>
+            <th className="w-tn">The numbers</th>
+            <td>12 days, 7 production deployments (7 of 7 built "Ready"), 10 user interviews, 5 field captures, 1 production incident diagnosed and fixed.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>1 · The question I brought</h2>
+      <p>
+        Everyone in the PM market is being told "learn AI." Most answers stop at "use ChatGPT for emails."
+        My question was sharper: <b>a PM who can't code - can she ship real, public products by directing an
+        AI agent? And what does that partnership actually feel like from the PM's seat?</b>
+      </p>
+      <p>
+        The answer turned out to be a working artifact AND a mental model - and I ran the whole thing as a
+        product experiment on myself, with the same disciplines from case study #1: declare hypotheses,
+        capture honestly, verify with receipts, and label limitations.
+      </p>
+
+      <h2>2 · The operating model we converged on</h2>
+      <p>
+        The single most important thing I built in 12 days wasn't the site - it was this division of labor,
+        which emerged through use, not planning:
+      </p>
+      <table>
+        <tbody>
+          <tr>
+            <th>I owned (human)</th>
+            <th>The agent did (AI)</th>
+          </tr>
+          <tr>
+            <td>Choosing the problem and scope cuts (Biology-only MVP, no social features)</td>
+            <td>Writing every line of code (Next.js app, prototype, deploy scripts)</td>
+          </tr>
+          <tr>
+            <td>Research design and 10 user interviews</td>
+            <td>Turning my raw capture into structured case-study sections</td>
+          </tr>
+          <tr>
+            <td>Success metrics and pre-registered thresholds</td>
+            <td>Building the measuring instruments (streak persistence, scoring logic)</td>
+          </tr>
+          <tr>
+            <td>The Go/Kill decision, the PRD sign-off, the Month-2 route</td>
+            <td>Deployment plumbing - repo, pipeline, production access</td>
+          </tr>
+          <tr>
+            <td>Honesty: refusing fabricated data, refusing fake dates</td>
+            <td>Enforcing refused choices consistently across artifacts</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        <b>One-line version:</b> the agent compressed months of engineering into days; it made no product
+        decision in 12 days, and I reviewed nothing it decided - because it never decided.
+      </p>
+
+      <h2>3 · What shipped, with receipts</h2>
+      <ul>
+        <li><a href="/projects/spaced-revision-companion">Case study #1 (Recall)</a> - a full PM cycle: research, prototype v0.1 to v0.4, a no-reminder return experiment, verdict GO, signed-off PRD.</li>
+        <li><a href="/projects/swiggy-vs-zomato">Case study #2 (Swiggy vs Zomato)</a> - a comparative teardown with a 5-capture field study and PM recommendations.</li>
+        <li>Interactive prototype v0.4 - 4 experiment-driven versions, NEET-style scoring, per-device streak instrument.</li>
+        <li>Production deployment on Vercel - public URL, working pipeline, 7 of 7 builds Ready.</li>
+      </ul>
+      <p className="logline">
+        Receipts are auditable without trusting me: the GitHub commit history shows every decision as a
+        commit message with its date and the dashboard shows every deployment's state.
+      </p>
+
+      <h2>4 · The incident log (what went wrong - and what it taught)</h2>
+      <ol>
+        <li>
+          <b>The invisible login wall.</b> My production checks kept "failing" while the site looked fine in
+          my own logged-in browser - Vercel's default deployment protection was bouncing every unauthenticated
+          visitor (recruiters, students) behind a Vercel login. Caught it by testing as a stranger, not as the
+          owner. <b>PM lesson: test the product as the user, always - access is part of the product.</b>
+        </li>
+        <li>
+          <b>The honesty test - that I almost failed.</b> Early on I asked the agent to write interview
+          answers for students that weren't captured. The response was a refusal and a better process (honest
+          scoping, real capture templates). Same day the agent suggested a fix I hadn't asked for, which was
+          right. <b>PM lesson: AI enforces process discipline if you design it to - and accepting that
+          correction was the point of the exercise.</b>
+        </li>
+        <li>
+          <b>Measurement flakiness.</b> Verification checks flickered between "live" and "not live" - traced to
+          my own network path, not the product. <b>PM lesson: when the dashboard and the instinct disagree,
+          interrogate the measurement tool before the product.</b>
+        </li>
+      </ol>
+
+      <h2>5 · The tool review - from a first-time user's seat</h2>
+      <p>
+        N=1 perspective after 12 days of intensive use of the OpenChamber desktop harness - declared as
+        one practitioner's experience, not market research. (This section grows as usage notes land.)
+      </p>
+      <p className="todo">[Usage notes loading - the human's side of this review]</p>
+
+      <h2>6 · What this means for the PM role</h2>
+      <p>
+        The uncomfortable, useful conclusion: <b>AI moved the bottleneck. Writing code stopped being the
+        constraint; judgment became even more of one.</b> In 12 days the agent produced more artifacts than
+        I could review carefully - my real work shifted to choosing, cutting, verifying and staying honest.
+        The PMs who will win with AI aren't the ones who prompt best; they're the ones who can be trusted to
+        hold the steering wheel when the car got this fast. That's what this portfolio is for.
+      </p>
+
+      <h2>7 · Build log</h2>
+      <p className="logline">Week 3 - Case study #3 opened: practitioner's case study + agent-tool review (desk sections published; usage notes in flight).</p>
+    </div>
+  );
+}

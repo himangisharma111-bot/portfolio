@@ -69,6 +69,20 @@ export default function Home() {
               </a>
             </div>
 
+            <div className="card">
+              <span className="badge progress">Live · Practitioner's field study</span>
+              <h3>Shipping a product with an AI agent</h3>
+              <p>Case study #3, written on the front line: a PM with zero code directing an AI agent for 12 days - the operating model, the receipts, the incident log, and an honest review of the tool itself.</p>
+              <div className="meta">
+                <span className="chip">AI agent workflow</span>
+                <span className="chip">Tool review</span>
+                <span className="chip">Incident log</span>
+              </div>
+              <a className="more" href="/projects/shipping-with-ai-agent">
+                Read the case study →
+              </a>
+            </div>
+
             <div className="card ghost-card">
               <span className="badge soon">Coming · Week 9</span>
               <h3>SQL product analytics</h3>
