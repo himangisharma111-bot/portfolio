@@ -116,7 +116,7 @@ export default function Home() {
               <li>
                 <b>Currently building</b>
                 <br />
-                Recall - case study #1
+                Swiggy vs Zomato - case study #2
               </li>
               <li>
                 <b>Learning now</b>
