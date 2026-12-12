@@ -1,6 +1,6 @@
 # PRD v1.0 — Recall (spaced-revision companion for test mistakes)
 
-**Author:** Himangi Sharma · **Status:** Approved for v0.x experiments; v1 scope locked · **Date:** Week 2 of the build
+**Author:** Himangi Sharma · **Status:** v1 **signed off** in the Week 2 author review — grade wording confirmed against target students' reading (Q1), targets committed as-is (Q2), Month-2 route set: pilot → partner → store (Q3)
 **Derived from:** [Problem brief](problem-brief.md) (evidence + signed-off decision) · [Interview research kit](interview-script.md) · [Case study + experiment results](/projects/spaced-revision-companion)
 
 ---
@@ -86,7 +86,7 @@ NEET aspirants at large coaching institutes lose marks to questions they once an
 1. **Round 3 (next weekly test cycle):** chip screenshots per student; logging-behavior observation; topper re-check.
 2. **Prototype v1:** wireframe polish of Today + Session screens from all research; the grading moment stays research-mandated as built.
 3. **Distribution test:** 10+ students via the deployed URL; start measuring the metrics table above with real telemetry.
-4. **Decision point (Month 2):** build-for-store vs. coach-authoring pilot vs. platform partnership — with the Round 3 data in hand.
+4. **Decision point (Month 2):** if metrics pass — **(1) controlled pilot inside the coaching ecosystem first** ("if anything crashes, I'll handle it with my team"), **(2) platform partnership for distribution**, **(3) store build last** — highest cost, taken once pilot retention is proven. Route set by the author in the Week 2 review.
 
 ## 10 · Appendix
 

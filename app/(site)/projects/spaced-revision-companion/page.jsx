@@ -288,7 +288,7 @@ export default function CaseStudyRevisit() {
   <p className="logline">Week 2 — Return experiment locked (no reminders, ~4-day window, streak read-out); prototype v0.3 ships streak persistence so returning days are countable per student device.</p>
   <p className="logline">Deployed to production on Vercel — permanent URL live, immune to laptop sleeps. Round 2 handovers now use the deployed prototype link: any phone, any day, no external pressure.</p>
   <p className="logline">Week 2 — Round 2 read-out: 3/3 students returned on their own (no reminders), ~3–4 sessions each; grade-hint fix verified by all three; forced grading experienced as helpful — kept by design. Pre-registered criteria met → verdict: GO.</p>
-  <p className="logline">Week 2 — PRD v1.0 written and published (docs): requirements R1–R8, metrics with targets, risks and open questions — every line traceable to research or an experiment.</p>
+  <p className="logline">Week 2 — PRD v1.0 signed off after author review: grade wording confirmed (target students read it instantly), targets committed as set, and the Month-2 route reordered to pilot-first → partnership → store — the author's strategy call, with reasoning on record.</p>
   <p className="logline">Week 2 — v0.4: NEET-realism scoring (+4 / −1 / 0) at the end of every session and on each verdict card; grade copy sharpened to students' own words ("barely got there, with some guesswork" · "I was sure about it"). Full improvement trail added to the case study as the iteration log.</p>
       <p className="logline">Weeks 1–2 — 10 interviews done · problem brief v1 signed off.</p>
       <p className="logline">Week 3 — PRD review pass + prototype v1 wireframe polish.</p>
