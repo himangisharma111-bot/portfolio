@@ -181,19 +181,20 @@ export default function CaseStudySwiggyZomato() {
 
       <h3>Field entry 4 — Swiggy, second failure test: the refund that wasn't</h3>
       <p>
-        Ordered bhindi fry sabzi; received a different dry-fry thali. Help-desk outcome: a coupon of roughly
-        the same order value — <b>locked to that restaurant, with 7-day validity</b>.
+        Ordered bhindi fry sabzi; received a different dry-fry thali. Help-desk outcome: a generalized coupon of
+        roughly the same order value — usable anywhere on Swiggy, <b>but with only 7-day validity</b>.
       </p>
       <p>
         Applied on the next order: the coupon redeemed, but the <b>effective post-coupon price barely moved</b>
-        from the item's normal listed price. A refund with its own homework — restaurant-locked, expiring,
-        discounted off a base price the user can't verify — nets out close to zero in the user's felt math.
+        from the item's normal listed price. The credit's face value got eaten by inflated menu pricing — so a
+        "full refund coupon" felt, in the user's pocket, like a small discount off a higher price.
       </p>
       <p>
-        <b>PM lens:</b> compensation is a product surface, not a support cost. A refund that requires the user to
-        re-order the same restaurant within a week, off an unverifiable base price, is not restitution — it's a
-        re-acquisition coupon wearing a refund's clothes. Instant, universal credit (or refund to the original
-        payment method) for quality failures would cost little more and feel nothing alike.
+        <b>PM lens:</b> compensation is a product surface, not a support cost. A time-boxed coupon measured
+        against inflated menu bases is not restitution — it's a re-acquisition coupon wearing a refund's clothes.
+        The author's felt refund rounded to almost zero — and trust follows felt value, not face value. Instant,
+        flat credit (or refund to the original payment method) for quality failures would cost little more and
+        feel nothing alike.
       </p>
 
       <h3>Field entry 5 — Zomato, the support channel that never opens</h3>
@@ -245,19 +246,19 @@ export default function CaseStudySwiggyZomato() {
       <h3>Top 3 — if I were the PM</h3>
       <ol>
         <li><b>Platform owns resolution — never defect to the restaurant.</b> The contract is with the app; the user should never hear "restaurants' issue." Refunds resolve on-platform and are recovered from restaurants off-stage. For money-loss cases (undelivered items, payment debited): a live human inside <b>2 minutes</b> — eight-minute queues at the highest-emotion moment convert angry users into churned ones.</li>
-        <li><b>Fair, transparent recovery: instant credit for valid complaints — fraud handled off-stage.</b> Quality failures get instant universal credit (or refund to the original payment method): no restaurant-lock, no expiry games, no discounting off unverifiable bases. Frequency data drives <i>internal</i> goodwill tiers and fake-complaint red-zones — never the user-visible refund itself. The same failure gets the same refund for every customer; loyalty earns extras, not justice.</li>
+        <li><b>Fair, transparent recovery: instant credit for valid complaints — fraud handled off-stage.</b> Quality failures get instant credit at face value (or refund to the original payment method): no expiry pressure, no pricing games that can eat a credit's value, no discounting off inflated menu bases. Frequency data drives <i>internal</i> goodwill tiers and fake-complaint red-zones — never the user-visible refund itself. The same failure gets the same refund for every customer; loyalty earns extras, not justice.</li>
         <li><b>Spend on the recovery surface what you spend on coupons.</b> Both giants run flawless discount machinery at checkout and starve the moment of recovery. The "for me" preference loop (diet/allergy profiles that actually filter menus) and a peak-hour honesty layer are cheap on modern stacks — unbuilt because recovery isn't priced into the org. Price it.</li>
       </ol>
       <p className="logline">
         Every recommendation traces to field evidence: (1) Swiggy's bot → 8-min human wait → deflection; (2) the
-        refund-as-coupon case — restaurant-locked, 7-day validity, inflated base; (3) Zomato's email-only channel —
-        "discounts work, support doesn't."
+        refund-as-coupon case — 7-day validity, face value eaten by inflated menu pricing; (3) Zomato's email-only
+        channel — "discounts work, support doesn't."
       </p>
 
       <h2>7 · Build log</h2>
       <p className="logline">Week 3 — Comparative teardown opened: format set (dual-usage field study), business-model research published, 3 gap hypotheses pre-registered; prototype v0.4 of Recall stays live alongside.</p>
       <p className="logline">Week 3 — first captures landed: Swiggy failure test triggered organically (bot → ~8-min human wait → deflection to restaurant) — recorded with the author's PM observation; Zomato ETA landed in-band; a past undelivered-order case added, marked as recalled.</p>
-  <p className="logline">Week 3 — captures 4–5 filed: Swiggy's refund-as-coupon (restaurant-locked, 7-day validity, inflated base ≈ zero felt restitution); Zomato's email-only deflection — "discounts work, support doesn't." The platform-owns-resolution hypothesis is now backed by both apps.</p>
+  <p className="logline">Week 3 — captures 4–5 filed: Swiggy's refund-as-coupon (generalized coupon, but 7-day validity, and its face value eaten by inflated menu pricing ≈ zero felt restitution); Zomato's email-only deflection — "discounts work, support doesn't." The platform-owns-resolution hypothesis is now backed by both apps.</p>
   <p className="logline">Week 3 — Field study closed (5 captures). Synthesis published: "If I were the PM" top-3 — platform-owns-resolution, fair transparent recovery, priced recovery surface. Case study #2 final.</p>
       <p className="logline">Weeks 4–5 — Synthesis: flow-by-flow comparison, surviving gaps, "If I were the PM" top-3; case study published final.</p>
     </div>
