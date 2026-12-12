@@ -123,7 +123,7 @@ export default function CaseStudySwiggyZomato() {
           <tr>
             <td>When it goes wrong</td>
             <td>Wrong/missing item, refund speed, chat quality, how each app treats the "angry at 9pm" user</td>
-            <td>Swiggy tested ✓: bot → ~8-min human wait → deflection to restaurant. Zomato live test queued; prior undelivered case on record</td>
+            <td>Swiggy: 2 runs — failure deflected to restaurant + refund-as-coupon; Zomato: email-only deflection, no human reached. Platform ownership missing on both sides</td>
           </tr>
           <tr>
             <td>Post-order loop</td>
@@ -179,6 +179,36 @@ export default function CaseStudySwiggyZomato() {
         record. (Marked honestly: this predates the field study and is recalled from memory, not same-day capture.)
       </p>
 
+      <h3>Field entry 4 — Swiggy, second failure test: the refund that wasn't</h3>
+      <p>
+        Ordered bhindi fry sabzi; received a different dry-fry thali. Help-desk outcome: a coupon of roughly
+        the same order value — <b>locked to that restaurant, with 7-day validity</b>.
+      </p>
+      <p>
+        Applied on the next order: the coupon redeemed, but the <b>effective post-coupon price barely moved</b>
+        from the item's normal listed price. A refund with its own homework — restaurant-locked, expiring,
+        discounted off a base price the user can't verify — nets out close to zero in the user's felt math.
+      </p>
+      <p>
+        <b>PM lens:</b> compensation is a product surface, not a support cost. A refund that requires the user to
+        re-order the same restaurant within a week, off an unverifiable base price, is not restitution — it's a
+        re-acquisition coupon wearing a refund's clothes. Instant, universal credit (or refund to the original
+        payment method) for quality failures would cost little more and feel nothing alike.
+      </p>
+
+      <h3>Field entry 5 — Zomato, the support channel that never opens</h3>
+      <p>
+        Every complaint attempt follows one script: "sorry for the inconvenience — please mail us." The mail
+        channel answers late or never. Author's line for the record: <i>"Zomato is giving discounts, coupon
+        codes — but it is not working properly over support."</i>
+      </p>
+      <p>
+        <b>PM lens:</b> both giants run flawless discount machinery at checkout and starved support channels the
+        moment something breaks. Discounts protect <i>acquisition</i>; support protects <i>retention</i> — and the
+        second surface has been left unpriced. In this study's data: Swiggy at least reaches a human (eight
+        minutes, then a denial); Zomato never reaches anyone at all. Neither takes ownership as the platform.
+      </p>
+
       <h2>5 · Gap analysis: what NEITHER has built</h2>
       <p>
         Declared as <b>hypotheses</b> — each one gets field-tested during the study before I'll stand behind it.
@@ -217,6 +247,7 @@ export default function CaseStudySwiggyZomato() {
       <h2>7 · Build log</h2>
       <p className="logline">Week 3 — Comparative teardown opened: format set (dual-usage field study), business-model research published, 3 gap hypotheses pre-registered; prototype v0.4 of Recall stays live alongside.</p>
       <p className="logline">Week 3 — first captures landed: Swiggy failure test triggered organically (bot → ~8-min human wait → deflection to restaurant) — recorded with the author's PM observation; Zomato ETA landed in-band; a past undelivered-order case added, marked as recalled.</p>
+  <p className="logline">Week 3 — captures 4–5 filed: Swiggy's refund-as-coupon (restaurant-locked, 7-day validity, inflated base ≈ zero felt restitution); Zomato's email-only deflection — "discounts work, support doesn't." The platform-owns-resolution hypothesis is now backed by both apps.</p>
   <p className="logline">Weeks 3–4 — remaining field work: 1–2 more orders per app + the Zomato complaint test; then synthesis and "If I were the PM".</p>
       <p className="logline">Weeks 4–5 — Synthesis: flow-by-flow comparison, surviving gaps, "If I were the PM" top-3; case study published final.</p>
     </div>
