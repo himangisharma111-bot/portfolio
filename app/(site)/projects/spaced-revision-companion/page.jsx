@@ -98,8 +98,8 @@ export default function CaseStudyRevisit() {
       </ol>
       <p>
         <strong>Deliberate scoping:</strong> Biology only, no content creation, no social features, no
-        doubt-solving. The loop is the product; everything else is v2+. (Full scope decisions live in
-        the PRD, written in Week 3.)
+        doubt-solving. The loop is the product; everything else is v2+. (Full scope, requirements and
+        metrics: <a href="/docs/prd-recall-v1.md">PRD v1.0 — read the document</a>.)
       </p>
 
       <h2>4 · The prototype — v0.1, built as a hypothesis</h2>
@@ -258,7 +258,8 @@ export default function CaseStudyRevisit() {
   <p className="logline">Batch #1 complete — 10 interviews, N locked. 1 verbatim-captured, 9 batch-level; the capture gap is recorded and drives Round 2's process (live capture, small N, one sharp question).</p>
   <p className="logline">Dec 9 — Round 2 question locked (return experiment: no reminders, ~4-day window, streak read-out); prototype v0.3 ships streak persistence so returning days are countable per student device.</p>
   <p className="logline">Deployed to production on Vercel — permanent URL live, immune to laptop sleeps. Round 2 handovers now use the deployed prototype link: any phone, any day, no external pressure.</p>
-  <p className="logline">Dec 12 — Round 2 read-out: 3/3 students returned on their own (no reminders), ~3–4 sessions each; grade-hint fix verified by all three; forced grading experienced as helpful — kept by design. Pre-registered criteria met → verdict: GO. Next: PRD v1.</p>
+  <p className="logline">Dec 12 — Round 2 read-out: 3/3 students returned on their own (no reminders), ~3–4 sessions each; grade-hint fix verified by all three; forced grading experienced as helpful — kept by design. Pre-registered criteria met → verdict: GO.</p>
+  <p className="logline">Dec 12 — PRD v1.0 written and published (docs): requirements R1–R8, metrics with targets, risks and open questions — every line traceable to research or an experiment.</p>
       <p className="logline">Week of Dec 7 — 2 student interviews · problem brief v1. <span className="todo">(this week)</span></p>
       <p className="logline">Week of Dec 14 — Synthesis: users, JTBD, success metrics; PRD v1.</p>
       <p className="logline">Week of Dec 21 — Wireframes + PRD v2. Week of Dec 28 — Prototype v1. Week of Jan 4 — Publish final.</p>
