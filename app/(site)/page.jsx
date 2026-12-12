@@ -114,14 +114,19 @@ export default function Home() {
                 Allen Career Institute
               </li>
               <li>
-                <b>Currently building</b>
+                <b>Shipped</b>
                 <br />
-                Swiggy vs Zomato - case study #2
+                Recall - researched, prototyped, deployed (case study #1)
               </li>
               <li>
-                <b>Learning now</b>
+                <b>In the field</b>
                 <br />
-                SQL, Figma, PRD writing
+                Swiggy vs Zomato - comparative teardown (case study #2)
+              </li>
+              <li>
+                <b>Toolkit</b>
+                <br />
+                PRD authorship - SQL - teardown method
               </li>
             </ul>
           </div>
