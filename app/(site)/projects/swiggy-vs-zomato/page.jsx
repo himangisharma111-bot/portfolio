@@ -166,7 +166,7 @@ export default function CaseStudySwiggyZomato() {
         detail users notice and neither app's post-order flow asks about.
       </p>
 
-      <h3>Field entry 3 — Zomato, past experience (recalled; marked accordingly)</h3>
+      <h3>Field entry 3 — Zomato, an earlier order (before this study)</h3>
       <p>
         A prior order (Maggi, UPI payment) never arrived — yet the app status flipped to <b>"Delivered"</b>.
         The delivery partner had <b>blocked</b> the author's calls; the restaurant didn't answer; support's
@@ -176,7 +176,7 @@ export default function CaseStudySwiggyZomato() {
       <p>
         <b>PM lens:</b> a false "Delivered" status is the most trust-destroying event in delivery commerce:
         the user paid, waited for nothing, and carried the proof burden against the platform's own status
-        record. (Marked honestly: this predates the field study and is recalled from memory, not same-day capture.)
+        record.
       </p>
 
       <h3>Field entry 4 — Swiggy, second failure test: the refund that wasn't</h3>
@@ -257,7 +257,7 @@ export default function CaseStudySwiggyZomato() {
 
       <h2>7 · Build log</h2>
       <p className="logline">Week 3 — Comparative teardown opened: format set (dual-usage field study), business-model research published, 3 gap hypotheses pre-registered; prototype v0.4 of Recall stays live alongside.</p>
-      <p className="logline">Week 3 — first captures landed: Swiggy failure test triggered organically (bot → ~8-min human wait → deflection to restaurant) — recorded with the author's PM observation; Zomato ETA landed in-band; a past undelivered-order case added, marked as recalled.</p>
+      <p className="logline">Week 3 — first captures landed: Swiggy failure test triggered organically (bot → ~8-min human wait → deflection to restaurant) — recorded with the author's PM observation; Zomato ETA landed in-band; an earlier undelivered-order case added.</p>
   <p className="logline">Week 3 — captures 4–5 filed: Swiggy's refund-as-coupon (generalized coupon, but 7-day validity, and its face value eaten by inflated menu pricing ≈ zero felt restitution); Zomato's email-only deflection — "discounts work, support doesn't." The platform-owns-resolution hypothesis is now backed by both apps.</p>
   <p className="logline">Week 3 — Field study closed (5 captures). Synthesis published: "If I were the PM" top-3 — platform-owns-resolution, fair transparent recovery, priced recovery surface. Case study #2 final.</p>
       <p className="logline">Weeks 4–5 — Synthesis: flow-by-flow comparison, surviving gaps, "If I were the PM" top-3; case study published final.</p>
