@@ -130,7 +130,7 @@ function repBadge(c) {
 export default function PrototypePage() {
   const [screen, setScreen] = useState("today");
   const [cards, setCards] = useState(INITIAL_CARDS);
-  const [stats, setStats] = useState({ attempted: 0, again: 0, hard: 0, good: 0, mastered: 0 });
+  const [stats, setStats] = useState({ attempted: 0, again: 0, hard: 0, good: 0, mastered: 0, correct: 0, wrong: 0 });
   const [session, setSession] = useState(null); // { i } when a session is running
   const [picked, setPicked] = useState(null); // index of the option chosen on the current card
   const [finished, setFinished] = useState(false);
@@ -215,6 +215,7 @@ export default function PrototypePage() {
     const idx = session.i;
     const copy = cards.map((c) => ({ ...c }));
     const c = copy[idx];
+    const ok = picked === c.ans;
     let masteredUp = false;
     if (g === 0) {
       c.state = "requeued";
@@ -236,6 +237,8 @@ export default function PrototypePage() {
       hard: stats.hard + (g === 1 ? 1 : 0),
       good: stats.good + (g === 2 && !masteredUp ? 1 : 0),
       mastered: stats.mastered + (masteredUp ? 1 : 0),
+      correct: stats.correct + (ok ? 1 : 0),
+      wrong: stats.wrong + (ok ? 0 : 1),
     };
     setCards(copy);
     setStats(ns);
@@ -269,7 +272,7 @@ export default function PrototypePage() {
       <div className="stage">
         <a className="backlink" href="/projects/spaced-revision-companion">← Case study</a>
         <div className="center">
-          <span className="badge-line">Interactive prototype · v0.3</span>
+          <span className="badge-line">Interactive prototype · v0.4</span>
         </div>
         <h1>Recall — spaced revision for test mistakes</h1>
         <p className="sub">Hypothesis build for user research · MVP scoped to NEET Biology · not production UI</p>
@@ -298,8 +301,8 @@ export default function PrototypePage() {
                   {finished && summary ? (
                     <div className="summary-banner">
                       {summary.good + summary.mastered >= 6 ? "🎯" : "🧠"} Session done —{" "}
-                      {summary.attempted} attempted · {summary.mastered} mastered · {summary.again} requeued.
-                      Every schedule moved.
+                      <b>{summary.correct * 4 - summary.wrong} marks</b> ({summary.correct} × +4 · {summary.wrong} × −1) ·{" "}
+                      {summary.mastered} mastered · {summary.again} requeued. NEET-style: +4 correct, −1 wrong, 0 unanswered.
                     </div>
                   ) : null}
                   <div className="chips">
@@ -454,7 +457,7 @@ export default function PrototypePage() {
                   {picked !== null ? (
                     <>
                       <div className={"verdict " + (picked === current.ans ? "ok" : "no")}>
-                        <b>{picked === current.ans ? "✓ Correct" : "✗ Not quite"}</b>
+                        <b>{picked === current.ans ? "✓ Correct · +4" : "✗ Not quite · −1"}</b>
                         {current.why}
                       </div>
                       <div className="grade">
@@ -463,7 +466,7 @@ export default function PrototypePage() {
                         <button className="g-good" onClick={() => grade(2)}>Good</button>
                       </div>
                       <div className="grade-hint">
-                        Again — I couldn't answer it · Hard — barely got there · Good — I knew it
+                        Again — I couldn't answer it · Hard — barely got there, with some guesswork · Good — I was sure about it
                       </div>
                     </>
                   ) : null}

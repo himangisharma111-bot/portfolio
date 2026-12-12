@@ -41,10 +41,11 @@ NEET aspirants at large coaching institutes lose marks to questions they once an
 | R2 | Auto-schedule each mistake | Spaced queue: D+1 → D+3 → D+7 → D+21 | Spacing defeats retrieval decay; the four-step ladder is simple enough to trust and explain |
 | R3 | Daily revision session | Today's due mistakes as quick re-attempts with instant rationale; hard cap **≤20 min** | Time-poor aspirant; longer sessions become "one more subject to skip" (guardrail metric) |
 | R4 | Adaptive grading | **Again → requeue short (next day) · Hard → short-mid · Good → push interval out**; user *cannot proceed without grading* | Forced grading validated as helpful in Round 2 ("helps them analyse the chapter along with the specific question") — a guard-rail that reads as value |
-| R5 | Grade labels must be self-explanatory | Plain-language hints under the grade row: *"Again — I couldn't answer it · Hard — barely got there · Good — I knew it"* | Research-mandated (batch #1 confusion); fix verified in Round 2 |
+| R5 | Grade labels must be self-explanatory | Plain-language hints under the grade row: *"Again — I couldn't answer it · Hard — barely got there, with some guesswork · Good — I was sure about it"* | Research-mandated (batch #1 confusion); fix verified in Round 2 |
 | R6 | Mastery framing everywhere | Mastered counts, streaks, visible scheduled dates; no lapse-shaming | Substitute products died of demotivation; framing is a design decision from research |
 | R7 | Exit condition | Mistake marked **Mastered** after surviving the 21-day interval | Closes the loop; feeds the core metric |
 | R8 | Streak persistence | Streak counts consecutive days a device returned; resets on a skipped day; lives on the student's device | Doubles as the return-experiment instrument (v0.3) |
+| R9 | End-of-session scoring | +4 per correct · −1 per incorrect · 0 for unattempted — shown at the end of every session, and on each verdict card | Mirrors NEET's own marking scheme, so students calibrate to the exam's scoring math; unanswered = 0, exactly like the exam, so every attempt carries real stakes (shipped v0.4) |
 
 ## 5 · Success Metrics
 

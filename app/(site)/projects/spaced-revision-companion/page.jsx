@@ -107,12 +107,12 @@ export default function CaseStudyRevisit() {
         I built a clickable prototype <em>before</em> deep research so I could show it to students
         mid-interview and watch reactions to the core loop ("today's plan" and the grading moment are
         the make-or-break screens). It started as <strong>v0.1: hypothesis-made-visual</strong>; research
-        feedback from Interview #1 is already folded in (this version is v0.3). It is not a claim of
+        feedback from Interview #1 is already folded in (this version is v0.4). It is not a claim of
         production design.
       </p>
       <div className="cta-prototype">
         <a className="btn primary" href="/prototype" target="_blank" rel="noopener noreferrer">
-          Try the live prototype (v0.3)
+          Try the live prototype (v0.4)
         </a>
         <span className="logline">Start a session → attempt a card → grade it → watch schedules move.</span>
       </div>
@@ -121,7 +121,7 @@ export default function CaseStudyRevisit() {
           <b>Designed &amp; built:</b> <span className="todo">Himangi Sharma</span> — flows, screens
           and interactions by me, from my own classroom insight.
         </li>
-        <li><b>What v0.3 includes:</b> Today (daily plan), Session (attempt + grade + why), Mistake log, Progress — plus evidence-driven tweaks from Interview #1 (grading hints below the buttons), and <b>streak persistence (v0.3):</b> the streak counts consecutive days a device returned and resets when a day is skipped, so Round 2 becomes a measurable experiment.</li>
+        <li><b>What v0.4 includes:</b> Today (daily plan), Session (attempt + grade + why), Mistake log, Progress — plus evidence-driven tweaks from Interview #1 (grading hints below the buttons), <b>streak persistence (v0.3):</b> the streak counts consecutive days a device returned and resets when a day is skipped, and <b>NEET-realism scoring (v0.4): +4 for correct, −1 for incorrect, 0 for unattempted, shown at the end of every session.</b></li>
         <li><b>What it deliberately fakes:</b> data sync with test platforms, photo-to-OCR question capture. Listed as open questions below.</li>
       </ul>
 
@@ -185,7 +185,7 @@ export default function CaseStudyRevisit() {
             <span className="ufb gh">Hard</span>
             <span className="ufb gg">Good</span>
           </div>
-          <p className="uf-hint">Again — I couldn't answer it · Hard — barely got there · Good — I knew it</p>
+          <p className="uf-hint">Again — I couldn't answer it · Hard — barely got there, with some guesswork · Good — I was sure about it</p>
           <p className="uxfix-cap">Plain-language hints under every row — the interface now speaks the student's language.</p>
         </div>
       </div>
@@ -196,6 +196,35 @@ export default function CaseStudyRevisit() {
         ran on the pre-fix build because interviews moved faster than fixes — next time, ship between
         interview sessions, not after the batch.
       </p>
+
+      <h3>The iteration log — every problem found, fixed, and measured</h3>
+      <table>
+        <tbody>
+          <tr>
+            <th>Research finding</th><th>Shipped change</th><th>Verified</th>
+          </tr>
+          <tr>
+            <td>Grade labels confused students — "didn't get what is that good, hard etc." (Interview #1, Q9)</td>
+            <td>Plain-language hints under every grade row (v0.2)</td>
+            <td>Round 2: all three read the labels unprompted — "in the UI itself they have mentioned what each word means"</td>
+          </tr>
+          <tr>
+            <td>Substitute products die of demotivation, not time — "I felt burdened… I stopped" (Interview #1, Q6)</td>
+            <td>Mastery framing shipped in v0.3: per-device streak, Mastered counts, no lapse-shaming</td>
+            <td>Round 2: "a streak thing which I need to maintain"; 3/3 returned without a single reminder</td>
+          </tr>
+          <tr>
+            <td>Forced grading risked feeling like friction</td>
+            <td>Kept by design — can't move to the next question without logging difficulty</td>
+            <td>Round 2: read as value — "helps them analyse the chapter along with the specific question"</td>
+          </tr>
+          <tr>
+            <td>Sessions gave no sense of performance in exam terms</td>
+            <td>NEET-realism scoring shipped in v0.4: +4 correct · −1 incorrect · 0 unanswered, shown at the end of every session — and on every verdict card</td>
+            <td>Live now — read-outs feed Round 3</td>
+          </tr>
+        </tbody>
+      </table>
 
       <h2>6 · Success metrics (hypothesis, to be pressure-tested in the PRD)</h2>
       <table>
@@ -260,6 +289,7 @@ export default function CaseStudyRevisit() {
   <p className="logline">Deployed to production on Vercel — permanent URL live, immune to laptop sleeps. Round 2 handovers now use the deployed prototype link: any phone, any day, no external pressure.</p>
   <p className="logline">Dec 12 — Round 2 read-out: 3/3 students returned on their own (no reminders), ~3–4 sessions each; grade-hint fix verified by all three; forced grading experienced as helpful — kept by design. Pre-registered criteria met → verdict: GO.</p>
   <p className="logline">Dec 12 — PRD v1.0 written and published (docs): requirements R1–R8, metrics with targets, risks and open questions — every line traceable to research or an experiment.</p>
+  <p className="logline">Dec 12 — v0.4: NEET-realism scoring (+4 / −1 / 0) at the end of every session and on each verdict card; grade copy sharpened to students' own words ("barely got there, with some guesswork" · "I was sure about it"). Full improvement trail added to the case study as the iteration log.</p>
       <p className="logline">Week of Dec 7 — 2 student interviews · problem brief v1. <span className="todo">(this week)</span></p>
       <p className="logline">Week of Dec 14 — Synthesis: users, JTBD, success metrics; PRD v1.</p>
       <p className="logline">Week of Dec 21 — Wireframes + PRD v2. Week of Dec 28 — Prototype v1. Week of Jan 4 — Publish final.</p>
