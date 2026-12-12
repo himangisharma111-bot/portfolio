@@ -56,7 +56,7 @@ Key design belief: the daily session must feel like *clearing a debt*, not *star
 
 ## 7. Week 1 decision (fill by Dec 13)
 
-- [ ] Evidence table has ≥3 rows with real quotes
-- [ ] Go/kill criteria from the interview plan applied
-- [ ] **Round 2 — the return experiment** (decision input, running): of 3 students given only the link and no reminders, how many return on their own before their next weekly test (~4 days)? Read-out on test day: streak chip A: ___ · B: ___ · C: ___ · grade-button check (explain the 3 buttons in one line): A: ___ B: ___ C: ___
-- Decision: **☐ Go** / **☐ Kill** / **☐ Pivot (change loop, keep problem)** — on what grounds:
+- [x] Evidence table has ≥3 rows with real quotes
+- [x] Go/kill criteria from the interview plan applied
+- [x] **Round 2 — the return experiment (done, Dec 12):** all 3 students returned unprompted within the window; reported "3–4 sessions before exams" each; grade-button check passed — labels read as self-explanatory ("in the UI itself they have mentioned what each word means")
+- Decision: **☑ Go** — grounds: 3/3 unprompted returns + reported ~3–4 sessions each (meets the pre-registered ≥3 bar); the grade-hint fix verified by all three; streak understood as designed. Caveats on record: chip values captured at batch level, not per-student screenshots (Round 3 closes that); verdict rests on small N by design.

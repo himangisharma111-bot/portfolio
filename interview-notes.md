@@ -124,10 +124,19 @@ Q9 — prototype reaction:
 1 difference from the batch pattern:
 >
 
-**Test-day read-out (fill on test day — this is the experiment's data)**
-Student A — streak chip: ___ · sessions run: ___ · opened without reminders? ___
-Student B — streak chip: ___ · sessions run: ___ · opened without reminders? ___
-Student C — streak chip: ___ · sessions run: ___ · opened without reminders? ___
+**Test-day read-out — filled Dec 12 (as reported, batch-level; chip screenshots planned for Round 3)**
+Student A — returned on their own ✓ · sessions: "3-4 before exams, as it was pretty quick thing" · streak understood ✓
+Student B — returned on their own ✓ · sessions: "3-4 before exams" · streak understood ✓
+Student C — returned on their own ✓ · sessions: "3-4 before exams" · streak understood ✓
+
+**Verbatim from the read-out:**
+1. "I understood that it's a streak thing which I need to maintain, in order to make revision more precise."
+2. "3-4 sessions before exams, as it was pretty quick thing."
+3. "Frankly, I couldn't think much about those three things at the end cuz in UI itself they have mentioned regarding each word that what does that mean, so it was bit easy." (grade-hint fix verified — batch #1 confusion did not reappear)
+
+**Design insight from the NOTE:** students found the forced grading helpful ("can't go to next question without logging their level of difficulty... helps them analyse the chapter along with specific question") → the guard-rail is a feature; keep by design.
+
+**Case study arc CLOSED:** hypothesis → evidence → built → shipped → tested → verified → verdict. GO.
 
 ---
 

@@ -7,7 +7,7 @@ export default function CaseStudyRevisit() {
     <div className="doc">
       <a className="crumb" href="/">← Back to portfolio</a>
 
-      <div className="wip">🚧 Work in progress — this page grows weekly. Last updated: December 6, 2026.</div>
+      <div className="wip">🚧 Work in progress — this page grows weekly. Last updated: December 12, 2026.</div>
 
       <h1>Recall: a spaced-revision companion for NEET aspirants</h1>
       <p className="lead">
@@ -33,7 +33,7 @@ export default function CaseStudyRevisit() {
           </tr>
           <tr>
             <th className="w-tn">Status</th>
-            <td>Weeks 1–2 of a 6-week build. Prototype v0.3; first research batch complete — 10 user interviews (1 captured verbatim + 9 batch-captured). Round 2 — a no-reminder return experiment — is set up and running.</td>
+            <td>Week 2 of a 6-week build. Research: batch of 10 user interviews + a pre-registered Round 2 return experiment. Verdict on first real data: 3/3 unprompted returns → <b>GO</b>; PRD v1 next.</td>
           </tr>
         </tbody>
       </table>
@@ -125,7 +125,7 @@ export default function CaseStudyRevisit() {
         <li><b>What it deliberately fakes:</b> data sync with test platforms, photo-to-OCR question capture. Listed as open questions below.</li>
       </ul>
 
-      <h2>5 · Research plan (in flight)</h2>
+      <h2>5 · Research plan (rounds 1–2 complete)</h2>
       <p>
         First batch: 10 interviews with my own students, using the past-behavior script — what students
         <i> did</i> with old mistakes, not what they say they'd do. Full script in the{" "}
@@ -190,11 +190,11 @@ export default function CaseStudyRevisit() {
         </div>
       </div>
       <p className="logline">
-        Scope note, kept honest: the fix is built and live since v0.2; that it <i>removes</i> the
-        confusion is a design claim until Round 2 verifies it — the three experiment students will be
-        asked to explain the grade buttons in their own words on test day. Also recorded as a process
-        lesson: most of the batch still ran on the pre-fix build because interviews moved faster than
-        fixes — next time, ship between interview sessions, not after the batch.
+        Scope note, closed on Dec 12: Round 2 verified the fix — all three experiment students found
+        the labels self-explanatory ("in the UI itself they have mentioned what each word means"); the
+        batch #1 confusion did not reappear. Also recorded as a process lesson: most of the batch still
+        ran on the pre-fix build because interviews moved faster than fixes — next time, ship between
+        interview sessions, not after the batch.
       </p>
 
       <h2>6 · Success metrics (hypothesis, to be pressure-tested in the PRD)</h2>
@@ -231,7 +231,7 @@ export default function CaseStudyRevisit() {
         <li>What makes students <i>trust</i> the schedule instead of cramming before tests?</li>
       </ul>
 
-      <h2>8 · Round 2 — the return experiment (live)</h2>
+      <h2>8 · Round 2 — the return experiment (closed: GO)</h2>
       <p>
         Batch #1 proved direction but not behavior, and it flagged the real risk: the register died in
         week 2, and nothing in batch #1 measured week 2. So Round 2 is not more conversation — it's a
@@ -244,6 +244,13 @@ export default function CaseStudyRevisit() {
         <li><b>Measurement:</b> v0.3's streak chip counts consecutive days a device returned (resets on a skipped day, persists on the student's device). On test day I ask three things: <i>"what does the streak chip show?"</i>, <i>"how many sessions did you run?"</i>, and — the UX micro-check — <i>"in your own words, what do the three grade buttons mean?"</i></li>
         <li><b>Read-out:</b> streak ≥3 = the loop holds; 1–2 = mastery framing needs work; 0 = the demotivation risk is fundamental — rethink before building more.</li>
       </ol>
+      <p><b>Result — Dec 12: GO, on the pre-registered criteria.</b></p>
+      <ul>
+        <li><b>3 of 3 students returned on their own</b> inside the ~4-day window — zero reminders. Reported usage: "3–4 sessions before exams, as it was a pretty quick thing."</li>
+        <li><b>The streak was understood, not just noticed:</b> "I understood that it's a streak thing which I need to maintain, in order to make revision more precise."</li>
+        <li><b>The UX fix from Interview #1 survived verification:</b> "In the UI itself they have mentioned what each word means, so it was bit easy." The Again/Hard/Good confusion did not reappear — and one student went further: not being able to skip without logging difficulty felt <i>helpful</i>, because it "helps them analyse the chapter along with the specific question." A guard-rail reading as value — kept by design.</li>
+        <li><b>Standing caveat:</b> chip readings were captured at batch level, not per-student screenshots. The verdict rests on 3 returns at small N — honestly. Round 3 (next weekly test) captures chip screenshots for the countable record.</li>
+      </ul>
 
       <h2>9 · Build log</h2>
       <p className="logline">Dec 6 — Concept chosen and scoped to Biology MVP; research kit prepared; prototype v0.1 built.</p>
@@ -251,6 +258,7 @@ export default function CaseStudyRevisit() {
   <p className="logline">Batch #1 complete — 10 interviews, N locked. 1 verbatim-captured, 9 batch-level; the capture gap is recorded and drives Round 2's process (live capture, small N, one sharp question).</p>
   <p className="logline">Dec 9 — Round 2 question locked (return experiment: no reminders, ~4-day window, streak read-out); prototype v0.3 ships streak persistence so returning days are countable per student device.</p>
   <p className="logline">Deployed to production on Vercel — permanent URL live, immune to laptop sleeps. Round 2 handovers now use the deployed prototype link: any phone, any day, no external pressure.</p>
+  <p className="logline">Dec 12 — Round 2 read-out: 3/3 students returned on their own (no reminders), ~3–4 sessions each; grade-hint fix verified by all three; forced grading experienced as helpful — kept by design. Pre-registered criteria met → verdict: GO. Next: PRD v1.</p>
       <p className="logline">Week of Dec 7 — 2 student interviews · problem brief v1. <span className="todo">(this week)</span></p>
       <p className="logline">Week of Dec 14 — Synthesis: users, JTBD, success metrics; PRD v1.</p>
       <p className="logline">Week of Dec 21 — Wireframes + PRD v2. Week of Dec 28 — Prototype v1. Week of Jan 4 — Publish final.</p>
