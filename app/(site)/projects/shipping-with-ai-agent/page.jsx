@@ -7,7 +7,7 @@ export default function CaseStudyAIAgent() {
     <div className="doc">
       <a className="crumb" href="/">← Back to portfolio</a>
 
-      <div className="wip">📘 Case study published — the practitioner's review sections grow as usage notes come in. Last updated: Week 3.</div>
+      <div className="wip">📘 Case study published — the practitioner's tool review is live, with the author's findings quoted verbatim. (Week 3.)</div>
 
       <h1>Shipping a product with an AI agent - a non-technical PM's field study</h1>
       <p className="lead">
@@ -123,12 +123,51 @@ export default function CaseStudyAIAgent() {
         </li>
       </ol>
 
-      <h2>5 · The tool review - from a first-time user's seat</h2>
+      <h2>5 · The tool review: 12 days in a first-time user's seat</h2>
       <p>
-        N=1 perspective after 12 days of intensive use of the OpenChamber desktop harness - declared as
-        one practitioner's experience, not market research. (This section grows as usage notes land.)
+        Authored by me - the beginner this product is serving. Quoted findings below are my original
+        words, structured the way I'd put them to a PM of an agent product.
       </p>
-      <p className="todo">[Usage notes loading - the human's side of this review]</p>
+      <h3>Finding 1 - the vocabulary wall, day one</h3>
+      <p>
+        "Initially when I started using OpenChamber, I didn't understand how things were working, and I
+        was confused with new words." Behind that one line sits a real product gap: agent vocabulary -
+        deploy, commit, pipeline, token - is presented with no beginner's map. I shipped the product
+        anyway, but my first hours went to decoding, not directing.
+      </p>
+      <h3>Finding 2 - the disappearing analysis (my biggest finding)</h3>
+      <p>
+        "When we give the prompt, and it's analysing or working on the problem, we're able to see
+        background tasks, and sometimes statements like 'yeah, you got it right, you did well, bla bla' -
+        but when that analysis is completed, we can't find the same text in the output. And sometimes,
+        while we were reading that text, it vanishes off as the output is ready."
+      </p>
+      <p>
+        <b>Why this matters (my read):</b> the intermediate reasoning is where trust gets built - or lost.
+        Watching the agent work made me feel included; watching that work vanish the moment the answer
+        arrived left me unsure what I had actually approved. For a beginner that's a dilemma loop: the one
+        window into what the agent did closes exactly when you try to verify it.
+        <b> If I were the PM:</b> intermediate reasoning must persist - a findable log of what the agent
+        said, did and changed, linked from the final output. Receipts, not a disappearing act.
+      </p>
+      <h3>Finding 3 - the login-wall fear</h3>
+      <p>
+        "The login wall." Handing my accounts to a tool was the biggest felt risk of these 12 days - and
+        when my deployed link showed a login screen to everyone except me, that fear was momentarily
+        confirmed. Default-on deployment protection silently gates a beginner's first public launch.
+      </p>
+      <h3>Delight - the moment it all clicked</h3>
+      <p>
+        "When my 1st case study got deployed." One moment outweighed the friction: the portfolio was live,
+        my name was on it, and it opened on my phone. A tool that gets a beginner to that feeling within
+        days owns the market.
+      </p>
+      <h3>If I were the PM of an agent product</h3>
+      <ol>
+        <li><b>Persist the intermediate work.</b> Never delete reasoning text a user is reading mid-stream - keep a searchable log of every step, statement and change, linked from the final output.</li>
+        <li><b>A beginner map for the vocabulary.</b> A quick in-context tutorial (my "cherry point") that teaches deploy, commit, token inside the first session - not buried in docs nobody opens.</li>
+        <li><b>Make risk moments explicit.</b> When accounts, money or public access are involved - like deployment-protection defaults - say it in plain beginner language and ask, don't gate silently.</li>
+      </ol>
 
       <h2>6 · What this means for the PM role</h2>
       <p>
@@ -140,7 +179,7 @@ export default function CaseStudyAIAgent() {
       </p>
 
       <h2>7 · Build log</h2>
-      <p className="logline">Week 3 - Case study #3 opened: practitioner's case study + agent-tool review (desk sections published; usage notes in flight).</p>
+      <p className="logline">Week 3 — Section 5 published: the user's verbatim findings — the disappearing-analysis gap (agent reasoning vanishes when output arrives), the day-one vocabulary wall, the login-wall fear, the first-deploy delight - and her top-3 fixes, led by persistent reasoning logs.</p>
     </div>
   );
 }
