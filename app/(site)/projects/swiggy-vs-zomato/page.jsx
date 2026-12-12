@@ -118,12 +118,12 @@ export default function CaseStudySwiggyZomato() {
           <tr>
             <td>Live tracking &amp; ETA honesty</td>
             <td>Promise vs reality on peak-hour orders (promised time vs delivered time, recorded per order)</td>
-            <td><span className="todo">In progress</span></td>
+            <td>Early data: Swiggy over-promised (30–35 → ~40); Zomato's wider band landed in-range</td>
           </tr>
           <tr>
             <td>When it goes wrong</td>
             <td>Wrong/missing item, refund speed, chat quality, how each app treats the "angry at 9pm" user</td>
-            <td><span className="todo">In progress — one deliberate failure test queued</span></td>
+            <td>Swiggy tested ✓: bot → ~8-min human wait → deflection to restaurant. Zomato live test queued; prior undelivered case on record</td>
           </tr>
           <tr>
             <td>Post-order loop</td>
@@ -134,14 +134,50 @@ export default function CaseStudySwiggyZomato() {
       </table>
 
       <h2>4 · Early field observations (raw, captured at point of use)</h2>
-      <p className="todo">
-        Filling daily — raw capture from the 4-day dual study lands here before synthesis. Rule from case
-        study #1 applies: capture within minutes of the moment, or don't record it at all.
+      <p className="logline">
+        Rule from case study #1 applies: capture within minutes of the moment. Entries below are
+        reproduced with the author's original wording — facts first, feelings second.
       </p>
-      <ul className="todo">
-        <li>[Day 1 — Swiggy order #1: capture pending]</li>
-        <li>[Day 1 — Zomato order #1: capture pending]</li>
-      </ul>
+
+      <h3>Field entry 1 — Swiggy, peak-hour order (+ the failure test, triggered organically)</h3>
+      <p>
+        8:41 pm · red sauce pasta + veg sandwich. Promised <b>30–35 min</b>, delivered in <b>~40 min</b>.
+        Checkout showed <b>₹135 in fees, no surprise charges</b>; discount coupon applied. Taste below par for the pasta.
+      </p>
+      <p>
+        <b>The failure experience</b> (complaint filed the same evening): support bot first; on "issue not
+        resolved", a human representative was queued — <b>~8 minutes of waiting</b>; the agent's resolution:
+        "we cannot do anything in such issues as these are in the hands of restaurants" — and the chat was
+        <b> closed from their end</b>.
+      </p>
+      <p>
+        <b>Author's field observation (PM lens):</b> an 8-minute support queue is already customer-hostile at the
+        highest-emotion moment of a food order. Worse, the deflection is broken customer logic:
+        <i> "as a consumer ordering through a third-party app, I file the complaint in that app — I'm least
+        bothered about the restaurant's dealings behind it; I rely on Swiggy for resolution."</i> The resolution
+        duty belongs to the platform, which can recover costs from the restaurant off-stage. Deflection
+        language should never reach the user.
+      </p>
+
+      <h3>Field entry 2 — Zomato, peak-hour order</h3>
+      <p>
+        8:37 pm · sweet corn &amp; paneer pizza. Promised 40–45 min, arrived 9:04 — <b>within the band</b>.
+        No fee surprises. Friction: the pizza was <b>not cut into slices</b> — small, daily, exactly the kind of
+        detail users notice and neither app's post-order flow asks about.
+      </p>
+
+      <h3>Field entry 3 — Zomato, past experience (recalled; marked accordingly)</h3>
+      <p>
+        A prior order (Maggi, UPI payment) never arrived — yet the app status flipped to <b>"Delivered"</b>.
+        The delivery partner had <b>blocked</b> the author's calls; the restaurant didn't answer; support's
+        stance: "the order shows delivered; if you have a problem, mail us within 24 hours." The mail was sent —
+        <i> "still it was of no use. They didn't accept that it was not delivered."</i>
+      </p>
+      <p>
+        <b>PM lens:</b> a false "Delivered" status is the most trust-destroying event in delivery commerce:
+        the user paid, waited for nothing, and carried the proof burden against the platform's own status
+        record. (Marked honestly: this predates the field study and is recalled from memory, not same-day capture.)
+      </p>
 
       <h2>5 · Gap analysis: what NEITHER has built</h2>
       <p>
@@ -180,7 +216,8 @@ export default function CaseStudySwiggyZomato() {
 
       <h2>7 · Build log</h2>
       <p className="logline">Week 3 — Comparative teardown opened: format set (dual-usage field study), business-model research published, 3 gap hypotheses pre-registered; prototype v0.4 of Recall stays live alongside.</p>
-      <p className="logline">Weeks 3–4 — 4-day dual-usage study: raw observations posted daily; one deliberate failure test queued (wrong-item complaint on both apps).</p>
+      <p className="logline">Week 3 — first captures landed: Swiggy failure test triggered organically (bot → ~8-min human wait → deflection to restaurant) — recorded with the author's PM observation; Zomato ETA landed in-band; a past undelivered-order case added, marked as recalled.</p>
+  <p className="logline">Weeks 3–4 — remaining field work: 1–2 more orders per app + the Zomato complaint test; then synthesis and "If I were the PM".</p>
       <p className="logline">Weeks 4–5 — Synthesis: flow-by-flow comparison, surviving gaps, "If I were the PM" top-3; case study published final.</p>
     </div>
   );
