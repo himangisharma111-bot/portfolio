@@ -35,7 +35,7 @@ export default function Home() {
             <div className="card wide feature">
               <div className="thumb">⚡</div>
               <div>
-                <span className="badge progress">In progress · Week 1</span>
+                <span className="badge progress">Live · Round 2 experiment running</span>
                 <h3>Recall — a spaced-revision companion for NEET aspirants</h3>
                 <p>
                   Test mistakes get revised once, if ever — and students repeat them under exam
