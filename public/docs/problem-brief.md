@@ -1,7 +1,7 @@
 # Problem Brief v0 — Spaced Revision Companion (working title: Recall)
 
 > Status: **DRAFT** — v0 sections are pre-filled from classroom observation (hypothesis).
-> Your interviews this week turn yellow TODOs into evidence. Due: end of Week 1 (Dec 13).
+> Your interviews this week turn yellow TODOs into evidence. Due: end of Week 1.
 > Rule: if research contradicts this page, the page loses. That's the point of it.
 
 ## 1. Problem statement (v0)
@@ -54,9 +54,9 @@ Key design belief: the daily session must feel like *clearing a debt*, not *star
 3. Trust: why will a student believe the schedule works better than cramming?
 4. Scope guard: what's the smallest version that still proves the loop? (Biology-only was chosen — defend it.)
 
-## 7. Week 1 decision (fill by Dec 13)
+## 7. Week 1 decision
 
 - [x] Evidence table has ≥3 rows with real quotes
 - [x] Go/kill criteria from the interview plan applied
-- [x] **Round 2 — the return experiment (done, Dec 12):** all 3 students returned unprompted within the window; reported "3–4 sessions before exams" each; grade-button check passed — labels read as self-explanatory ("in the UI itself they have mentioned what each word means")
+- [x] **Round 2 — the return experiment (done, Week 2):** all 3 students returned unprompted within the window; reported "3–4 sessions before exams" each; grade-button check passed — labels read as self-explanatory ("in the UI itself they have mentioned what each word means")
 - Decision: **☑ Go** — grounds: 3/3 unprompted returns + reported ~3–4 sessions each (meets the pre-registered ≥3 bar); the grade-hint fix verified by all three; streak understood as designed. Caveats on record: chip values captured at batch level, not per-student screenshots (Round 3 closes that); verdict rests on small N by design.

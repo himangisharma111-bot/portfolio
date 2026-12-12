@@ -1,6 +1,6 @@
 # PRD v1.0 — Recall (spaced-revision companion for test mistakes)
 
-**Author:** Himangi Sharma · **Status:** Approved for v0.x experiments; v1 scope locked · **Date:** December 12, 2026
+**Author:** Himangi Sharma · **Status:** Approved for v0.x experiments; v1 scope locked · **Date:** Week 2 of the build
 **Derived from:** [Problem brief](problem-brief.md) (evidence + signed-off decision) · [Interview research kit](interview-script.md) · [Case study + experiment results](/projects/spaced-revision-companion)
 
 ---

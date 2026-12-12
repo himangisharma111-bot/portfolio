@@ -7,7 +7,7 @@ export default function CaseStudyRevisit() {
     <div className="doc">
       <a className="crumb" href="/">← Back to portfolio</a>
 
-      <div className="wip">🚧 Work in progress — this page grows weekly. Last updated: December 12, 2026.</div>
+      <div className="wip">🚧 Work in progress — this page grows weekly. Last updated: end of Week 2.</div>
 
       <h1>Recall: a spaced-revision companion for NEET aspirants</h1>
       <p className="lead">
@@ -52,9 +52,9 @@ export default function CaseStudyRevisit() {
         <li><b>Existing tools don't touch the loop.</b> Anki is powerful but high-friction and off-syllabus; test platforms end at the scorecard; the paper "mistake register" only works for the disciplined few.</li>
       </ul>
       <p className="todo">
-        → Being verified now: two student interviews are scheduled this week (Dec 7–13). This v0 claim is
-        written from observation, not data. If the research disagrees, the PRD changes — and this page
-        will say so. See the interview script in the research kit.
+        → Tested in Weeks 1–2 with 10 student interviews (section 5) — and the experiment verdict
+        supported the core claim. It was written from observation, not data; had the research disagreed,
+        the PRD would have changed. See the interview script in the research kit.
       </p>
 
       <h2>2 · Why existing products fail the job</h2>
@@ -190,7 +190,7 @@ export default function CaseStudyRevisit() {
         </div>
       </div>
       <p className="logline">
-        Scope note, closed on Dec 12: Round 2 verified the fix — all three experiment students found
+        Scope note, closed in Week 2: Round 2 verified the fix — all three experiment students found
         the labels self-explanatory ("in the UI itself they have mentioned what each word means"); the
         batch #1 confusion did not reappear. Also recorded as a process lesson: most of the batch still
         ran on the pre-fix build because interviews moved faster than fixes — next time, ship between
@@ -273,7 +273,7 @@ export default function CaseStudyRevisit() {
         <li><b>Measurement:</b> v0.3's streak chip counts consecutive days a device returned (resets on a skipped day, persists on the student's device). On test day I ask three things: <i>"what does the streak chip show?"</i>, <i>"how many sessions did you run?"</i>, and — the UX micro-check — <i>"in your own words, what do the three grade buttons mean?"</i></li>
         <li><b>Read-out:</b> streak ≥3 = the loop holds; 1–2 = mastery framing needs work; 0 = the demotivation risk is fundamental — rethink before building more.</li>
       </ol>
-      <p><b>Result — Dec 12: GO, on the pre-registered criteria.</b></p>
+      <p><b>Result — Week 2: GO, on the pre-registered criteria.</b></p>
       <ul>
         <li><b>3 of 3 students returned on their own</b> inside the ~4-day window — zero reminders. Reported usage: "3–4 sessions before exams, as it was a pretty quick thing."</li>
         <li><b>The streak was understood, not just noticed:</b> "I understood that it's a streak thing which I need to maintain, in order to make revision more precise."</li>
@@ -282,17 +282,17 @@ export default function CaseStudyRevisit() {
       </ul>
 
       <h2>9 · Build log</h2>
-      <p className="logline">Dec 6 — Concept chosen and scoped to Biology MVP; research kit prepared; prototype v0.1 built.</p>
+      <p className="logline">Week 1 — Concept chosen and scoped to Biology MVP; research kit prepared; prototype v0.1 built.</p>
   <p className="logline">Interview #1 done → prototype updated to v0.2: plain-language grade hints added (students misread Again/Hard/Good); mastery framing reinforced after the #1 churn signal proved emotional (register users quit of demotivation, not time).</p>
   <p className="logline">Batch #1 complete — 10 interviews, N locked. 1 verbatim-captured, 9 batch-level; the capture gap is recorded and drives Round 2's process (live capture, small N, one sharp question).</p>
-  <p className="logline">Dec 9 — Round 2 question locked (return experiment: no reminders, ~4-day window, streak read-out); prototype v0.3 ships streak persistence so returning days are countable per student device.</p>
+  <p className="logline">Week 2 — Return experiment locked (no reminders, ~4-day window, streak read-out); prototype v0.3 ships streak persistence so returning days are countable per student device.</p>
   <p className="logline">Deployed to production on Vercel — permanent URL live, immune to laptop sleeps. Round 2 handovers now use the deployed prototype link: any phone, any day, no external pressure.</p>
-  <p className="logline">Dec 12 — Round 2 read-out: 3/3 students returned on their own (no reminders), ~3–4 sessions each; grade-hint fix verified by all three; forced grading experienced as helpful — kept by design. Pre-registered criteria met → verdict: GO.</p>
-  <p className="logline">Dec 12 — PRD v1.0 written and published (docs): requirements R1–R8, metrics with targets, risks and open questions — every line traceable to research or an experiment.</p>
-  <p className="logline">Dec 12 — v0.4: NEET-realism scoring (+4 / −1 / 0) at the end of every session and on each verdict card; grade copy sharpened to students' own words ("barely got there, with some guesswork" · "I was sure about it"). Full improvement trail added to the case study as the iteration log.</p>
-      <p className="logline">Week of Dec 7 — 2 student interviews · problem brief v1. <span className="todo">(this week)</span></p>
-      <p className="logline">Week of Dec 14 — Synthesis: users, JTBD, success metrics; PRD v1.</p>
-      <p className="logline">Week of Dec 21 — Wireframes + PRD v2. Week of Dec 28 — Prototype v1. Week of Jan 4 — Publish final.</p>
+  <p className="logline">Week 2 — Round 2 read-out: 3/3 students returned on their own (no reminders), ~3–4 sessions each; grade-hint fix verified by all three; forced grading experienced as helpful — kept by design. Pre-registered criteria met → verdict: GO.</p>
+  <p className="logline">Week 2 — PRD v1.0 written and published (docs): requirements R1–R8, metrics with targets, risks and open questions — every line traceable to research or an experiment.</p>
+  <p className="logline">Week 2 — v0.4: NEET-realism scoring (+4 / −1 / 0) at the end of every session and on each verdict card; grade copy sharpened to students' own words ("barely got there, with some guesswork" · "I was sure about it"). Full improvement trail added to the case study as the iteration log.</p>
+      <p className="logline">Weeks 1–2 — 10 interviews done · problem brief v1 signed off.</p>
+      <p className="logline">Week 3 — PRD review pass + prototype v1 wireframe polish.</p>
+      <p className="logline">Weeks 4–6 — Round 3 chip-screenshot read-outs · distribution test on 10+ students · build decision at Month 2.</p>
     </div>
   );
 }
