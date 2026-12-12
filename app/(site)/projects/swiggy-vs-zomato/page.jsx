@@ -1,0 +1,187 @@
+export const metadata = {
+  title: "Case study: Swiggy vs Zomato — comparative teardown",
+};
+
+export default function CaseStudySwiggyZomato() {
+  return (
+    <div className="doc">
+      <a className="crumb" href="/">← Back to portfolio</a>
+
+      <div className="wip">🚧 Work in progress — desk research published; field observations from 4 days of dual usage are being added weekly. Last updated: Week 3.</div>
+
+      <h1>Swiggy vs Zomato: two doors into the same kitchen</h1>
+      <p className="lead">
+        A comparative teardown of India's two food-delivery giants — what they optimize for, where
+        they genuinely differ, and the gaps both leave open. Written from public information plus
+        my own dual-usage field notes, recorded the honest way: observation first, opinions second.
+      </p>
+
+      <h2>TL;DR</h2>
+      <table>
+        <tbody>
+          <tr>
+            <th className="w-tn">The format</th>
+            <td>A head-to-head teardown: same flows, run on both apps, compared side by side — closing with a gap analysis of features <i>neither</i> has built.</td>
+          </tr>
+          <tr>
+            <th className="w-tn">The products</th>
+            <td>Swiggy (est. 2014, Bengaluru — food delivery + Instamart quick-commerce) and Zomato (est. 2008, Gurugram — discovery-first origin, food delivery + Blinkit, operating as Eternal Limited since its 2025 rename).</td>
+          </tr>
+          <tr>
+            <th className="w-tn">My role</th>
+            <td>Solo analyst: category desk research, structured dual-usage field study, gap analysis and feature proposals.</td>
+          </tr>
+          <tr>
+            <th className="w-tn">Status</th>
+            <td>Week 3 of the build: desk research live; field study in flight (4 days, both apps, daily-life ordering).</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>1 · Why compare instead of dissect one</h2>
+      <p>
+        A single-product teardown shows you <i>one company's logic</i>. A comparative teardown shows you the
+        <i> category's logic</i>: where competitors converged (features users now take for granted), where they
+        deliberately diverged (each one's bet on the future), and what <strong>neither</strong> has built —
+        because convergence across two giants is the best evidence something is genuinely missing from the market.
+      </p>
+      <p>
+        My method, declared upfront: use <strong>both apps for the full cycle — search, order, pay, track, eat,
+        complain</strong> — for 4 days of normal life, capturing notes at the moment of use (the capture discipline
+        I built in case study #1, applied here: <span className="todo">capture within minutes or lose the data</span>).
+      </p>
+
+      <h2>2 · Business models: same plate, different kitchens</h2>
+      <table>
+        <tbody>
+          <tr>
+            <th>Layer</th>
+            <th>Swiggy</th>
+            <th>Zomato (Eternal)</th>
+          </tr>
+          <tr>
+            <td>Core: marketplace</td>
+            <td>Commission per order + delivery fees + surge/weather fees + restaurant ads</td>
+            <td>Same core engine — commissions, delivery fees, advertised listings</td>
+          </tr>
+          <tr>
+            <td>Membership</td>
+            <td>Swiggy One (delivery waivers, priority, bundled across apps)</td>
+            <td>Zomato Gold (free delivery tiers, exclusives; older Gold dining program rebranded into the stack)</td>
+          </tr>
+          <tr>
+            <td>Bet on the next wave</td>
+            <td><b>Instamart</b> — 10-20 minute groceries (dark-store network)</td>
+            <td><b>Blinkit</b> — acquired 2022; now a headline growth engine of the parent</td>
+          </tr>
+          <tr>
+            <td>Other bets</td>
+            <td>Dineout (acquired 2024 — dining-out reservations)</td>
+            <td>District (going-out app: events, movies, dining) · Hyperpure (B2B supply to restaurants)</td>
+          </tr>
+          <tr>
+            <td>Tell me it's a duopoly</td>
+            <td>The two giants keep buying or building the <i>same adjacency: quick-commerce + dining-out + supply chain</i>. When rivals converge on strategy, competition shifts to execution: ETAs, ad-load, dark-store density.</td>
+            <td>…</td>
+          </tr>
+        </tbody>
+      </table>
+      <p className="logline">
+        <b>PM reading of the table:</b> both companies are racing to own "everything between you and food."
+        When two market leaders make identical strategic bets, the differentiator that matters next is not features
+        everyone copies — it's the gaps <i>neither sees as revenue</i> (section 7).
+      </p>
+
+      <h2>3 · Same flows, run on both — the field study</h2>
+      <p>
+        Both apps pass nearly identical flows. The interesting data lives in how each handles the
+        <i> edges</i>: peak-hour ETAs, wrong addresses, refunds, customer service, and the moment something
+        goes wrong with a ₹300 dinner.
+      </p>
+      <table>
+        <tbody>
+          <tr>
+            <th>Flow</th>
+            <th>What I compare</th>
+            <th>Status</th>
+          </tr>
+          <tr>
+            <td>Search &amp; discovery</td>
+            <td>Ads vs organic results (count sponsored listings above the fold); filter quality; dish vs restaurant search</td>
+            <td><span className="todo">Field notes in progress — Week 3</span></td>
+          </tr>
+          <tr>
+            <td>Cart &amp; checkout</td>
+            <td>Fee transparency (itemised? surge disclosed upfront?); group ordering; schedule-ahead support</td>
+            <td><span className="todo">In progress</span></td>
+          </tr>
+          <tr>
+            <td>Live tracking &amp; ETA honesty</td>
+            <td>Promise vs reality on peak-hour orders (promised time vs delivered time, recorded per order)</td>
+            <td><span className="todo">In progress</span></td>
+          </tr>
+          <tr>
+            <td>When it goes wrong</td>
+            <td>Wrong/missing item, refund speed, chat quality, how each app treats the "angry at 9pm" user</td>
+            <td><span className="todo">In progress — one deliberate failure test queued</span></td>
+          </tr>
+          <tr>
+            <td>Post-order loop</td>
+            <td>Do they learn my preferences for MY benefit — or only to sell me better ads?</td>
+            <td><span className="todo">In progress</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>4 · Early field observations (raw, captured at point of use)</h2>
+      <p className="todo">
+        Filling daily — raw capture from the 4-day dual study lands here before synthesis. Rule from case
+        study #1 applies: capture within minutes of the moment, or don't record it at all.
+      </p>
+      <ul className="todo">
+        <li>[Day 1 — Swiggy order #1: capture pending]</li>
+        <li>[Day 1 — Zomato order #1: capture pending]</li>
+      </ul>
+
+      <h2>5 · Gap analysis: what NEITHER has built</h2>
+      <p>
+        Declared as <b>hypotheses</b> — each one gets field-tested during the study before I'll stand behind it.
+        (Case study #1's rule: pre-register, then verify.)
+      </p>
+      <ol>
+        <li>
+          <b>The peak-hour honesty layer.</b> Both apps quote optimistic ETAs and bury surge fees late in checkout.
+          Feature proposal: a probability band ("Friday 9pm delivery: ~45 min ± 10, surge ₹25 — shown before you
+          build the cart") — trading a short-term conversion dip for long-term trust. Neither has dared, because
+          ads and surge are monetization; honesty is not.
+        </li>
+        <li>
+          <b>The user-owned preference engine.</b> Both platforms learn enormous amounts about me — and spend it
+          almost entirely on <i>their</i> monetization (sponsored listings shaped by my behavior). Missing: the
+          "for me" loop — persistent diet/allergy profiles that actually filter menus, and a personal memory of
+          my failures ("never order biryani from X at 9pm on a Friday"). Data spent on the user, not just the ad
+          marketplace.
+        </li>
+        <li>
+          <b>Routine baskets &amp; meal planning.</b> Weekly staples are re-ordered from scratch every time.
+          Missing: a scheduled recurring basket ("same 6 items every Monday evening") and a light meal-planning
+          view tying the week's dinners to one checkout. Quick-commerce's dark stores make this cheap to build —
+          neither has made it central.
+        </li>
+      </ol>
+      <p className="todo">
+        Verification plan: each gap gets checked inside the field study (does an equivalent feature already
+        exist? does my observation hold across both apps?) and the section above gets rewritten with the
+        surviving set — plus anything the field study surfaces that my desk list missed.
+      </p>
+
+      <h2>6 · If I were the PM</h2>
+      <p><span className="todo">Writing last, after the field study closes — ranked top-3 improvements with cost/effort reasoning.</span></p>
+
+      <h2>7 · Build log</h2>
+      <p className="logline">Week 3 — Comparative teardown opened: format set (dual-usage field study), business-model research published, 3 gap hypotheses pre-registered; prototype v0.4 of Recall stays live alongside.</p>
+      <p className="logline">Weeks 3–4 — 4-day dual-usage study: raw observations posted daily; one deliberate failure test queued (wrong-item complaint on both apps).</p>
+      <p className="logline">Weeks 4–5 — Synthesis: flow-by-flow comparison, surviving gaps, "If I were the PM" top-3; case study published final.</p>
+    </div>
+  );
+}

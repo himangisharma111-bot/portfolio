@@ -35,19 +35,19 @@ export default function Home() {
             <div className="card wide feature">
               <div className="thumb">⚡</div>
               <div>
-                <span className="badge live">Live · Round 2 verdict: GO</span>
+                <span className="badge live">Live · Verdict: GO · PRD signed off</span>
                 <h3>Recall — a spaced-revision companion for NEET aspirants</h3>
                 <p>
-                  Test mistakes get revised once, if ever — and students repeat them under exam
-                  pressure. Designing the app that turns every mistake into a scheduled, spaced
-                  re-test. From classroom insight through research interviews, a written PRD, and an
-                  interactive prototype.
+                  Test mistakes get revised once, if ever — so I designed the app that schedules every
+                  mistake for a spaced re-test. Researched with 10 real users, prototyped through 4
+                  experiment-driven versions, verified with a no-reminder return study (3/3 returned on
+                  their own), and closed with a signed-off PRD. Deployed live.
                 </p>
                 <div className="meta">
                   <span className="chip">User research</span>
-                  <span className="chip">PRD</span>
-                  <span className="chip">Interactive prototype</span>
-                  <span className="chip">EdTech · B2C</span>
+                  <span className="chip">PRD (signed off)</span>
+                  <span className="chip">Prototype v0.4</span>
+                  <span className="chip">Deployed</span>
                 </div>
                 <a className="more" href="/projects/spaced-revision-companion">
                   Read the case study →
@@ -55,10 +55,18 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="card ghost-card">
-              <span className="badge soon">Coming · Week 7</span>
-              <h3>Product teardown — a consumer app</h3>
-              <p>A full teardown of a fintech/consumer product to show product sense outside my domain.</p>
+            <div className="card">
+              <span className="badge live">Live · Field study in flight</span>
+              <h3>Swiggy vs Zomato — a comparative teardown</h3>
+              <p>Case study #2 proves range outside my domain: India's two food-delivery giants compared flow-by-flow — business models, fee transparency, ETA honesty — closing with a gap analysis of what both are missing.</p>
+              <div className="meta">
+                <span className="chip">Comparative teardown</span>
+                <span className="chip">Field study</span>
+                <span className="chip">Gap analysis</span>
+              </div>
+              <a className="more" href="/projects/swiggy-vs-zomato">
+                Read the case study →
+              </a>
             </div>
 
             <div className="card ghost-card">
