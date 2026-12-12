@@ -7,7 +7,7 @@ export default function CaseStudySwiggyZomato() {
     <div className="doc">
       <a className="crumb" href="/">← Back to portfolio</a>
 
-      <div className="wip">🚧 Work in progress — desk research published; field observations from 4 days of dual usage are being added weekly. Last updated: Week 3.</div>
+      <div className="wip">📘 Case study published — desk research, 5 field captures, synthesis and PM recommendations live. (Week 3 of the portfolio build.)</div>
 
       <h1>Swiggy vs Zomato: two doors into the same kitchen</h1>
       <p className="lead">
@@ -33,7 +33,7 @@ export default function CaseStudySwiggyZomato() {
           </tr>
           <tr>
             <th className="w-tn">Status</th>
-            <td>Week 3 of the build: desk research live; field study in flight (4 days, both apps, daily-life ordering).</td>
+            <td>Published final: desk research + 5 field captures + synthesis. Case study complete.</td>
           </tr>
         </tbody>
       </table>
@@ -242,13 +242,23 @@ export default function CaseStudySwiggyZomato() {
       </p>
 
       <h2>6 · If I were the PM</h2>
-      <p><span className="todo">Writing last, after the field study closes — ranked top-3 improvements with cost/effort reasoning.</span></p>
+      <h3>Top 3 — if I were the PM</h3>
+      <ol>
+        <li><b>Platform owns resolution — never defect to the restaurant.</b> The contract is with the app; the user should never hear "restaurants' issue." Refunds resolve on-platform and are recovered from restaurants off-stage. For money-loss cases (undelivered items, payment debited): a live human inside <b>2 minutes</b> — eight-minute queues at the highest-emotion moment convert angry users into churned ones.</li>
+        <li><b>Fair, transparent recovery: instant credit for valid complaints — fraud handled off-stage.</b> Quality failures get instant universal credit (or refund to the original payment method): no restaurant-lock, no expiry games, no discounting off unverifiable bases. Frequency data drives <i>internal</i> goodwill tiers and fake-complaint red-zones — never the user-visible refund itself. The same failure gets the same refund for every customer; loyalty earns extras, not justice.</li>
+        <li><b>Spend on the recovery surface what you spend on coupons.</b> Both giants run flawless discount machinery at checkout and starve the moment of recovery. The "for me" preference loop (diet/allergy profiles that actually filter menus) and a peak-hour honesty layer are cheap on modern stacks — unbuilt because recovery isn't priced into the org. Price it.</li>
+      </ol>
+      <p className="logline">
+        Every recommendation traces to field evidence: (1) Swiggy's bot → 8-min human wait → deflection; (2) the
+        refund-as-coupon case — restaurant-locked, 7-day validity, inflated base; (3) Zomato's email-only channel —
+        "discounts work, support doesn't."
+      </p>
 
       <h2>7 · Build log</h2>
       <p className="logline">Week 3 — Comparative teardown opened: format set (dual-usage field study), business-model research published, 3 gap hypotheses pre-registered; prototype v0.4 of Recall stays live alongside.</p>
       <p className="logline">Week 3 — first captures landed: Swiggy failure test triggered organically (bot → ~8-min human wait → deflection to restaurant) — recorded with the author's PM observation; Zomato ETA landed in-band; a past undelivered-order case added, marked as recalled.</p>
   <p className="logline">Week 3 — captures 4–5 filed: Swiggy's refund-as-coupon (restaurant-locked, 7-day validity, inflated base ≈ zero felt restitution); Zomato's email-only deflection — "discounts work, support doesn't." The platform-owns-resolution hypothesis is now backed by both apps.</p>
-  <p className="logline">Weeks 3–4 — remaining field work: 1–2 more orders per app + the Zomato complaint test; then synthesis and "If I were the PM".</p>
+  <p className="logline">Week 3 — Field study closed (5 captures). Synthesis published: "If I were the PM" top-3 — platform-owns-resolution, fair transparent recovery, priced recovery surface. Case study #2 final.</p>
       <p className="logline">Weeks 4–5 — Synthesis: flow-by-flow comparison, surviving gaps, "If I were the PM" top-3; case study published final.</p>
     </div>
   );

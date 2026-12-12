@@ -290,6 +290,7 @@ export default function CaseStudyRevisit() {
   <p className="logline">Week 2 — Round 2 read-out: 3/3 students returned on their own (no reminders), ~3–4 sessions each; grade-hint fix verified by all three; forced grading experienced as helpful — kept by design. Pre-registered criteria met → verdict: GO.</p>
   <p className="logline">Week 2 — PRD v1.0 signed off after author review: grade wording confirmed (target students read it instantly), targets committed as set, and the Month-2 route reordered to pilot-first → partnership → store — the author's strategy call, with reasoning on record.</p>
   <p className="logline">Week 2 — v0.4: NEET-realism scoring (+4 / −1 / 0) at the end of every session and on each verdict card; grade copy sharpened to students' own words ("barely got there, with some guesswork" · "I was sure about it"). Full improvement trail added to the case study as the iteration log.</p>
+  <p className="logline">Week 3 — v0.5 candidate from author review: one calm recovery line after every −1 ("no worries — every demotivation is motivation for your next step"), paired with the scheduled retry date so recovery comes with an action, not just a pep-talk.</p>
       <p className="logline">Weeks 1–2 — 10 interviews done · problem brief v1 signed off.</p>
       <p className="logline">Week 3 — PRD review pass + prototype v1 wireframe polish.</p>
       <p className="logline">Weeks 4–6 — Round 3 chip-screenshot read-outs · distribution test on 10+ students · build decision at Month 2.</p>

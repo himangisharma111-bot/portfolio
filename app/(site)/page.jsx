@@ -56,9 +56,9 @@ export default function Home() {
             </div>
 
             <div className="card">
-              <span className="badge live">Live · Field study in flight</span>
+              <span className="badge live">Published · Teardown complete</span>
               <h3>Swiggy vs Zomato — a comparative teardown</h3>
-              <p>Case study #2 proves range outside my domain: India's two food-delivery giants compared flow-by-flow — business models, fee transparency, ETA honesty — closing with a gap analysis of what both are missing.</p>
+              <p>Case study #2 proves range outside my domain: India's two food-delivery giants compared flow-by-flow — business models, fee transparency, ETA honesty — closing with a gap analysis of what both are missing, and the author's PM recommendations.</p>
               <div className="meta">
                 <span className="chip">Comparative teardown</span>
                 <span className="chip">Field study</span>
