@@ -260,6 +260,11 @@ export default function CaseStudyAIAgent() {
         The PMs who will win with AI aren't the ones who prompt best; they're the ones who can be trusted to
         hold the steering wheel when the car got this fast. That's what this portfolio is for.
       </p>
+      <p className="lead">
+        "When I started using OpenChamber, I didn't even know what deployment meant. Now I have deployed
+        three case studies."
+        <span className="logline">- Himangi Sharma, Week 3 of the build</span>
+      </p>
 
       <h2>7 · Build log</h2>
           <p className="logline">A decision log - every event in build order, by week and type. The raw trail: <a href="https://github.com/himangisharma111-bot/portfolio">GitHub commits</a>.</p>
