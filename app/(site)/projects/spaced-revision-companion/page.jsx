@@ -97,7 +97,7 @@ export default function CaseStudyRevisit() {
         <li><b>Exit condition</b> → mistake marked <i>Mastered</i> after surviving the 21-day interval.</li>
       </ol>
       <p>
-        <strong>Deliberate scoping:</strong> Biology only, no content creation, no social features, no
+        <strong>Why only Biology (for now):</strong> Biology, no content creation, no social features, no
         doubt-solving. The loop is the product; everything else is v2+. (Full scope, requirements and
         metrics: <a href="/docs/prd-recall-v1.md">PRD v1.0 - read the document</a>.)
       </p>
@@ -154,8 +154,9 @@ export default function CaseStudyRevisit() {
         for these nine, and none were invented.
       </p>
       <p className="todo">
-        Capture honesty (self-flagged): this batch proves <i>direction</i>, not per-student
-        distribution. That's a process finding too - I let nine interviews happen without live capture.
+        And the part I'm not proud of: this batch proves <i>direction</i>, not per-student
+        distribution. Interview #1 lived in a Google Doc because I sent it to a collaborator; the other
+        nine lived only in my memory at class time. That's a process finding too - and I let it happen.
         <b> Round 2</b> keeps the script but fixes the process: live per-student capture, small N, and
         one sharp research question per interview. Convergence is easy to claim in any case study;
         distribution is what earns it - that's what Round 2 is for.

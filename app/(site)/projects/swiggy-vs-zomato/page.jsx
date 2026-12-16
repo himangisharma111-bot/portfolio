@@ -13,7 +13,7 @@ export default function CaseStudySwiggyZomato() {
       <p className="lead">
         A comparative teardown of India's two food-delivery giants - what they optimize for, where
         they genuinely differ, and the gaps both leave open. Written from public information plus
-        my own dual-usage field notes, recorded the honest way: observation first, opinions second.
+        my own dual-usage field notes, recorded at the moment of use: observation first, opinions second.
       </p>
 
       <h2>TL;DR</h2>

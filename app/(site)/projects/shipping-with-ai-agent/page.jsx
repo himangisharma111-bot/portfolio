@@ -78,6 +78,11 @@ export default function CaseStudyAIAgent() {
         AI agent? And what does that partnership actually feel like from the PM's seat?</b>
       </p>
       <p>
+        Full honesty about my starting point: when this project began, <b>I didn't know what GitHub was.</b>
+        I asked it out loud, in plain words. Twelve days later my work lived there. If AI tools can close
+        that gap for a PM, then how I worked with it is worth documenting - including the parts I got wrong.
+      </p>
+      <p>
         The answer turned out to be a working artifact AND a mental model - and I ran the whole thing as a
         product experiment on myself, with the same disciplines from case study #1: declare hypotheses,
         capture honestly, verify with receipts, and label limitations.
@@ -129,8 +134,8 @@ export default function CaseStudyAIAgent() {
         <li>Production deployment on Vercel - public URL, working pipeline, 7 of 7 builds Ready.</li>
       </ul>
       <p className="logline">
-        Receipts are auditable without trusting me: the GitHub commit history shows every decision as a
-        commit message with its date and the dashboard shows every deployment's state.
+        Nobody has to take my word for it: the GitHub commit history shows every decision as a commit
+        message, and the deployment dashboard shows every build's state.
       </p>
 
       <h2>4 · The incident log (what went wrong - and what it taught)</h2>
@@ -180,7 +185,8 @@ export default function CaseStudyAIAgent() {
         arrived left me unsure what I had actually approved. For a beginner that's a dilemma loop: the one
         window into what the agent did closes exactly when you try to verify it.
         <b> If I were the PM:</b> intermediate reasoning must persist - a findable log of what the agent
-        said, did and changed, linked from the final output. Receipts, not a disappearing act.
+        said, did and changed, linked from the final output. The reasoning should still be on the record
+        after the answer arrives - that's the whole fix.
       </p>
       <h3>Finding 3 - the login-wall fear</h3>
       <p>

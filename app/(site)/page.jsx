@@ -8,8 +8,8 @@ export default function Home() {
           <p className="lede">
             Biology faculty at Allen, M.Sc Biotech from VIT Vellore - now building products with
             shipped proof instead of promises: two published case studies, a signed-off PRD, and a
-            live interactive prototype. Every artifact researched with real users, and everything
-            here is public.
+            live interactive prototype. Every artifact researched with real users, everything public,
+            and the occasional mistake documented too.
           </p>
           <a className="btn primary" href="/projects/spaced-revision-companion">
             Read the first case study
