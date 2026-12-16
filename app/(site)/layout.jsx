@@ -14,6 +14,8 @@ export default function SiteLayout({ children }) {
           </a>
           <div className="nav-links">
             <a href="/#work">Case studies</a>
+            <a href="/#skills">Skills</a>
+            <a href="/#ai">AI workflow</a>
             <a href="/#about">About</a>
             <a href="/#contact">Contact</a>
           </div>
