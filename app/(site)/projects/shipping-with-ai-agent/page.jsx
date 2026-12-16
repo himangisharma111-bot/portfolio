@@ -39,6 +39,38 @@ export default function CaseStudyAIAgent() {
         </tbody>
       </table>
 
+      <h2>My solutions for agent products - proposed by the author from field experience</h2>
+      <p className="logline">
+        The three fixes below are <b>my own proposals</b>, drawn from my first 12 days of using an agent
+        product - and each is expanded with priorities in the tool review (section 5). They are the short
+        answer to "does she know how to work with AI?"
+      </p>
+      <table>
+        <tbody>
+          <tr><th>My solution</th><th>The problem I experienced</th><th>Expanded in</th></tr>
+          <tr>
+            <td><b>1. The intermediate analysis must never vanish.</b> Agent reasoning should persist as a searchable log, linked to the final output.</td>
+            <td>While the agent worked, I could see its reasoning - and it vanished the moment the answer arrived, so I could never re-read what I had approved (finding F2).</td>
+            <td>Section 5 - F2 (P0, structural)</td>
+          </tr>
+          <tr>
+            <td><b>2. A quick tutorial + vocabulary map for beginners.</b> Deploy, commit, token - the words agents use should be taught in-context in the first session, not left to guesswork.</td>
+            <td>Day one I spent decoding instead of directing - "confused with new words" (finding F1).</td>
+            <td>Section 5 - F1 (P1, quick win)</td>
+          </tr>
+          <tr>
+            <td><b>3. Risk moments must be explicit, not silent.</b> When accounts, money or public access are involved, the tool should explain in beginner language and ask - never gate behind a silent default.</td>
+            <td>Deployment protection silently gated my public link behind a login wall (finding F3).</td>
+            <td>Section 5 - F3 (P1)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p className="logline">
+        Bonus proposal: a <b>first-deploy quick-win path</b> - the tool should get a beginner to a deployed
+        moment within days, because that moment ("my 1st case study got deployed") is what converts a
+        confused beginner into a loyal user.
+      </p>
+
       <h2>1 · The question I brought</h2>
       <p>
         Everyone in the PM market is being told "learn AI." Most answers stop at "use ChatGPT for emails."
