@@ -85,7 +85,7 @@ export default function CaseStudyAIAgent() {
       <p>
         The answer turned out to be a working artifact AND a mental model - and I ran the whole thing as a
         product experiment on myself, with the same disciplines from case study #1: declare hypotheses,
-        capture honestly, verify with receipts, and label limitations.
+        capture honestly, verify the trail itself, and label limitations.
       </p>
 
       <h2>2 · The operating model we converged on</h2>
@@ -126,7 +126,7 @@ export default function CaseStudyAIAgent() {
         decision in 12 days - every decision in these artifacts is mine.
       </p>
 
-      <h2>3 · What shipped, with receipts</h2>
+      <h2>3 · What shipped</h2>
       <ul>
         <li><a href="/projects/spaced-revision-companion">Case study #1 (Recall)</a> - a full PM cycle: research, prototype v0.1 to v0.4, a no-reminder return experiment, verdict GO, signed-off PRD.</li>
         <li><a href="/projects/swiggy-vs-zomato">Case study #2 (Swiggy vs Zomato)</a> - a comparative teardown with a 5-capture field study and PM recommendations.</li>
@@ -247,7 +247,7 @@ export default function CaseStudyAIAgent() {
       <h3>If I were the PM of an agent product - with priorities</h3>
       <p className="logline">Each fix traces to a finding. Order matters: F2 first (trust), quick wins early so D1 arrives sooner.</p>
       <ol>
-        <li><b>P0 - Persist the intermediate work (fixes F2). What:</b> an append-only, searchable stream of the agent's steps, statements and changes - kept forever, linked from the final output. <b>Why:</b> my dilemma loop - the one window into what the agent did closed exactly when I tried to verify it. <b>Principle:</b> intermediate work is a feature, not a log to purge. Receipts, not a disappearing act.</li>
+        <li><b>P0 - Persist the intermediate work (fixes F2). What:</b> an append-only, searchable stream of the agent's steps, statements and changes - kept forever, linked from the final output. <b>Why:</b> my dilemma loop - the one window into what the agent did closed exactly when I tried to verify it. <b>Principle:</b> intermediate work is a feature, not a log to purge - the reasoning still on record after the answer arrives.</li>
         <li><b>P1 - A beginner map for the vocabulary (fixes F1). What:</b> a quick in-context tutorial in the first session - deploy, commit, token - with a permanent glossary one click away. <b>Why:</b> my "cherry point"; until day 2 I was decoding when I should have been directing. <b>Effort:</b> the cheapest of the three, and it upgrades every beginner's first hours.</li>
         <li><b>P1 - Make risk moments explicit (fixes F3). What:</b> when accounts, money or public access are involved - like deployment-protection defaults - say so in plain beginner language and ask, don't gate silently. <b>Why:</b> my "login wall" fear confirmed itself the day my public link showed strangers a login screen.</li>
       </ol>
@@ -266,7 +266,7 @@ export default function CaseStudyAIAgent() {
       <table>
         <tbody>
           <tr><th>Week</th><th>Event</th><th>Type</th></tr>
-          <tr><td>3</td><td>Case study opened: operating model, receipts and incident log published; desk sections written from the real 12-day build</td><td>Structure</td></tr>
+          <tr><td>3</td><td>Case study opened: decision trail and incident log published; desk sections written from the real 12-day build</td><td>Structure</td></tr>
           <tr><td>3</td><td>Section 5 published: tool review with the user's verbatim findings (disappearing-analysis gap, vocabulary wall, login-wall fear, first-deploy delight) and top-3 fixes</td><td>Review</td></tr>
           <tr><td>Next</td><td>Expand the review as usage continues; re-test findings against future agent sessions</td><td>Plan</td></tr>
         </tbody>
