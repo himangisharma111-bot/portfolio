@@ -288,11 +288,18 @@ export default function CaseStudySwiggyZomato() {
       </p>
 
       <h2>7 · Build log</h2>
-      <p className="logline">Week 3 - Comparative teardown opened: format set (dual-usage field study), business-model research published, 3 gap hypotheses pre-registered; prototype v0.4 of Recall stays live alongside.</p>
-      <p className="logline">Week 3 - first captures landed: Swiggy failure test triggered organically (bot → ~8-min human wait → deflection to restaurant) - recorded with the author's PM observation; Zomato ETA landed in-band; an earlier undelivered-order case added.</p>
-  <p className="logline">Week 3 - captures 4-5 filed: Swiggy's refund-as-coupon (generalized coupon, but 7-day validity, and its face value eaten by inflated menu pricing ≈ zero felt restitution); Zomato's email-only deflection - "discounts work, support doesn't." The platform-owns-resolution hypothesis is now backed by both apps.</p>
-  <p className="logline">Week 3 - Field study closed (5 captures). Synthesis published: "If I were the PM" top-3 - platform-owns-resolution, fair transparent recovery, priced recovery surface. Case study #2 final.</p>
-      <p className="logline">Weeks 4-5 - Synthesis: flow-by-flow comparison, surviving gaps, "If I were the PM" top-3; case study published final.</p>
+      <p className="logline">A decision log - every event in build order, by week and type. The raw trail: <a href="https://github.com/himangisharma111-bot/portfolio">GitHub commits</a>.</p>
+      <table>
+        <tbody>
+          <tr><th>Week</th><th>Event</th><th>Type</th></tr>
+          <tr><td>3</td><td>Case study opened: dual-usage field-study format set; business-model research published; 3 gap hypotheses pre-registered</td><td>Structure</td></tr>
+          <tr><td>3</td><td>Captures 1-3: Swiggy failure test (bot → 8-min human → deflection), Zomato ETA in-band, earlier undelivered case (pre-study)</td><td>Field data</td></tr>
+          <tr><td>3</td><td>Captures 4-5: refund-as-coupon (7-day validity, face value eaten by inflated pricing); Zomato email-only deflection → platform-owns-resolution thesis</td><td>Field data</td></tr>
+          <tr><td>3</td><td>Capture 6: tracker chip stalled at "5 min away" for 15+ minutes; support gave no reason</td><td>Field data</td></tr>
+          <tr><td>3</td><td>Study closed (6 captures): synthesis + "If I were the PM" top-3 published; 4-layer refund framework designed from field data</td><td>Decision</td></tr>
+          <tr><td>Next</td><td>Field validation of flows not captured this round (search, checkout, post-order loop)</td><td>Plan</td></tr>
+        </tbody>
+      </table>
     </div>
   );
 }

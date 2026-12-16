@@ -282,16 +282,22 @@ export default function CaseStudyRevisit() {
       </ul>
 
       <h2>9 · Build log</h2>
-      <p className="logline">Week 1 - Concept chosen and scoped to Biology MVP; research kit prepared; prototype v0.1 built.</p>
-      <p className="logline">Week 1 - Interview #1 done → prototype updated to v0.2: plain-language grade hints added (students misread Again/Hard/Good); mastery framing reinforced after the #1 churn signal proved emotional (register users quit of demotivation, not time).</p>
-      <p className="logline">Weeks 1-2 - Batch #1 complete: 10 interviews, N locked. 1 verbatim-captured, 9 batch-level; the capture gap is recorded and drives Round 2's process (live capture, small N, one sharp question).</p>
-      <p className="logline">Week 2 - Return experiment locked (no reminders, ~4-day window, streak read-out); prototype v0.3 ships streak persistence so returning days are countable per student device.</p>
-      <p className="logline">Week 2 - Deployed to production on Vercel: permanent URL live, immune to laptop sleeps. Round 2 handovers ran entirely on the deployed link - any phone, any day, no reminders.</p>
-      <p className="logline">Week 2 - Round 2 read-out: 3/3 students returned on their own (no reminders), ~3-4 sessions each; grade-hint fix verified by all three; forced grading experienced as helpful - kept by design. Pre-registered criteria met → verdict: GO.</p>
-      <p className="logline">Week 2 - PRD v1.0 signed off after author review: grade wording confirmed (target students read it instantly), targets committed as set, and the Month-2 route reordered to pilot-first → partnership → store - the author's strategy call, with reasoning on record.</p>
-      <p className="logline">Week 2 - v0.4: NEET-realism scoring (+4 / −1 / 0) at the end of every session and on each verdict card; grade copy sharpened to students' own words ("barely got there, with some guesswork" · "I was sure about it"). Full improvement trail added to the case study as the iteration log.</p>
-      <p className="logline">Week 3 - v0.5 candidate from author review: one calm recovery line after every −1 ("no worries - every demotivation is motivation for your next step"), paired with the scheduled retry date so recovery comes with an action, not just a pep-talk.</p>
-      <p className="logline">Next - Round 3 chip-screenshot read-outs · distribution test on 10+ students · prototype v1 wireframe polish · build decision at Month 2.</p>
+      <p className="logline">A decision log - every event in build order, by week and type. The raw trail: <a href="https://github.com/himangisharma111-bot/portfolio">GitHub commits</a>.</p>
+      <table>
+        <tbody>
+          <tr><th>Week</th><th>Event</th><th>Type</th></tr>
+          <tr><td>1</td><td>Concept chosen; Biology-only MVP scoped; research kit prepared; prototype v0.1 built</td><td>Build</td></tr>
+          <tr><td>1</td><td>Interview #1 (verbatim) done → prototype v0.2: plain-language grade hints; mastery framing adopted</td><td>Research + Fix</td></tr>
+          <tr><td>1-2</td><td>Batch #1 complete: 10 interviews, N locked; capture gap recorded → Round 2 process redesigned</td><td>Research</td></tr>
+          <tr><td>2</td><td>Return experiment locked (no reminders, ~4-day window, streak read-out); prototype v0.3 ships streak persistence</td><td>Experiment prep</td></tr>
+          <tr><td>2</td><td>Deployed to production on Vercel; permanent URL live</td><td>Deploy</td></tr>
+          <tr><td>2</td><td>Round 2 read-out: 3/3 unprompted returns (~3-4 sessions each) → verdict GO</td><td>Experiment</td></tr>
+          <tr><td>2</td><td>PRD v1.0 signed off; Month-2 route reordered: pilot → partnership → store</td><td>Decision</td></tr>
+          <tr><td>2</td><td>v0.4: NEET-realism scoring (+4 / −1 / 0) on every session and verdict card</td><td>Build</td></tr>
+          <tr><td>3</td><td>v0.5 candidate: recovery line after every −1, paired with the scheduled retry date</td><td>Decision (candidate)</td></tr>
+          <tr><td>Next</td><td>Round 3 chip screenshots · distribution test (10+ students) · prototype v1 polish · build decision at Month 2</td><td>Plan</td></tr>
+        </tbody>
+      </table>
     </div>
   );
 }
