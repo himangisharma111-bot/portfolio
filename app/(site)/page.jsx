@@ -73,7 +73,7 @@ export default function Home() {
             <div className="card">
               <span className="badge live">Published · Case study complete</span>
               <h3>Shipping a product with an AI agent</h3>
-              <p>Case study #3, written on the front line: a PM with zero code directing an AI agent for 12 days - the operating model, the receipts, the incident log, and an honest review of the tool itself.</p>
+              <p>Case study #3, written on the front line: a PM with zero code directing an AI agent for 12 days - the operating model, the decision trail, the incident log, and an honest review of the tool itself.</p>
               <div className="meta">
                 <span className="chip">AI agent workflow</span>
                 <span className="chip">Tool review</span>
