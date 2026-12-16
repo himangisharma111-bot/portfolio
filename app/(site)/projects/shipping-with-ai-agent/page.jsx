@@ -179,7 +179,15 @@ export default function CaseStudyAIAgent() {
       </p>
 
       <h2>7 · Build log</h2>
-      <p className="logline">Week 3 - Section 5 published: the user's verbatim findings - the disappearing-analysis gap (agent reasoning vanishes when output arrives), the day-one vocabulary wall, the login-wall fear, the first-deploy delight - and her top-3 fixes, led by persistent reasoning logs.</p>
+          <p className="logline">A decision log - every event in build order, by week and type. The raw trail: <a href="https://github.com/himangisharma111-bot/portfolio">GitHub commits</a>.</p>
+      <table>
+        <tbody>
+          <tr><th>Week</th><th>Event</th><th>Type</th></tr>
+          <tr><td>3</td><td>Case study opened: operating model, receipts and incident log published; desk sections written from the real 12-day build</td><td>Structure</td></tr>
+          <tr><td>3</td><td>Section 5 published: tool review with the user's verbatim findings (disappearing-analysis gap, vocabulary wall, login-wall fear, first-deploy delight) and top-3 fixes</td><td>Review</td></tr>
+          <tr><td>Next</td><td>Expand the review as usage continues; re-test findings against future agent sessions</td><td>Plan</td></tr>
+        </tbody>
+      </table>
     </div>
   );
 }
