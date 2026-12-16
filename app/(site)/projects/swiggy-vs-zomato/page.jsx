@@ -7,7 +7,7 @@ export default function CaseStudySwiggyZomato() {
     <div className="doc">
       <a className="crumb" href="/">← Back to portfolio</a>
 
-      <div className="wip">📘 Case study published - desk research, 5 field captures, synthesis and PM recommendations live. (Week 3 of the portfolio build.)</div>
+      <div className="wip">📘 Case study published - desk research, 6 field captures, synthesis and PM recommendations live. (Week 3 of the portfolio build.)</div>
 
       <h1>Swiggy vs Zomato: two doors into the same kitchen</h1>
       <p className="lead">
@@ -33,7 +33,7 @@ export default function CaseStudySwiggyZomato() {
           </tr>
           <tr>
             <th className="w-tn">Status</th>
-            <td>Published final: desk research + 5 field captures + synthesis. Case study complete.</td>
+            <td>Published final: desk research + 6 field captures + synthesis. Case study complete.</td>
           </tr>
         </tbody>
       </table>
@@ -109,17 +109,17 @@ export default function CaseStudySwiggyZomato() {
           <tr>
             <td>Search &amp; discovery</td>
             <td>Ads vs organic results (count sponsored listings above the fold); filter quality; dish vs restaurant search</td>
-            <td><span className="todo">Not completed in this round - future study</span></td>
+            <td>Desk-level analysis done - field validation scheduled in the next study round</td>
           </tr>
           <tr>
             <td>Cart &amp; checkout</td>
             <td>Fee transparency (itemised? surge disclosed upfront?); group ordering; schedule-ahead support</td>
-            <td><span className="todo">Not completed in this round - future study</span></td>
+            <td>Desk-level analysis done - field validation scheduled in the next study round</td>
           </tr>
           <tr>
             <td>Live tracking &amp; ETA honesty</td>
             <td>Promise vs reality on peak-hour orders (promised time vs delivered time, recorded per order)</td>
-            <td>Early data: Swiggy over-promised (30-35 → ~40); Zomato's wider band landed in-range</td>
+            <td>Early data: Swiggy over-promised (30-35 → ~40); Zomato's wider band landed in-range. New capture: the tracker chip froze at <b>"5 min away"</b> for 15+ minutes while the order wasn't moving - and support gave no reason</td>
           </tr>
           <tr>
             <td>When it goes wrong</td>
@@ -129,7 +129,7 @@ export default function CaseStudySwiggyZomato() {
           <tr>
             <td>Post-order loop</td>
             <td>Do they learn my preferences for MY benefit - or only to sell me better ads?</td>
-            <td><span className="todo">Not completed in this round - future study</span></td>
+            <td>Desk-level analysis done - field validation scheduled in the next study round</td>
           </tr>
         </tbody>
       </table>
@@ -211,6 +211,26 @@ export default function CaseStudySwiggyZomato() {
         minutes, then a denial); Zomato never reaches anyone at all. Neither takes ownership as the platform.
       </p>
 
+      <h3>Field entry 6 - the tracker that stops telling the truth</h3>
+      <p>
+        While tracking an order, the chip shows <b>"5 minutes away"</b> - and stays at 5 minutes for
+        <b> 15+ minutes</b> while the order isn't moving. To a hungry customer watching that screen, one
+        frozen detail reads as <b>cheating</b> - not as a delay.
+      </p>
+      <p>
+        On checking with help support about exactly this, the answer was: <i>"sorry, your order is delayed -
+        we will try to ship it as soon as possible."</i> No reason. No revised time. The only two questions
+        a customer has in that moment - <b>"why did the tracker lie to me?"</b> and <b>"when is it really
+        coming?"</b> - both stay unanswered.
+      </p>
+      <p>
+        <b>PM lens:</b> show <b>exact, real timing inside tracking</b> - even when the delay exists because
+        of xyz reason. A delay stated with its cause ("rider stuck in rain near you - new ETA 25 min")
+        keeps trust; a frozen "5 minutes" manufactures anxiety and ends in betrayal. The frustration comes
+        from uncertainty, not from the delay itself - and clarity inside tracking reduces that frustration
+        more than any coupon offered after it.
+      </p>
+
       <h2>5 · Gap analysis: what NEITHER has built</h2>
       <p>
         Declared as <b>hypotheses</b> - each one gets field-tested during the study before I'll stand behind it.
@@ -222,6 +242,9 @@ export default function CaseStudySwiggyZomato() {
           Feature proposal: a probability band ("Friday 9pm delivery: ~45 min ± 10, surge ₹25 - shown before you
           build the cart") - trading a short-term conversion dip for long-term trust. Neither has dared, because
           ads and surge are monetization; honesty is not.
+          <b> Field capture (Week 3):</b> the stall isn't only at quote time - the tracking chip itself froze
+          at "5 minutes away" for 15+ minutes on a live order (field entry 6). So the honesty layer must cover
+          the tracking moment too: live truth while the order is moving, not just the promise at checkout.
         </li>
         <li>
           <b>The user-owned preference engine.</b> Both platforms learn enormous amounts about me - and spend it
@@ -247,13 +270,21 @@ export default function CaseStudySwiggyZomato() {
       <h3>Top 3 - if I were the PM</h3>
       <ol>
         <li><b>Platform owns resolution - never defect to the restaurant.</b> The contract is with the app; the user should never hear "restaurants' issue." Refunds resolve on-platform and are recovered from restaurants off-stage. For money-loss cases (undelivered items, payment debited): a live human inside <b>2 minutes</b> - eight-minute queues at the highest-emotion moment convert angry users into churned ones.</li>
-        <li><b>Fair, transparent recovery: instant credit for valid complaints - fraud handled off-stage.</b> Quality failures get instant credit at face value (or refund to the original payment method): no expiry pressure, no pricing games that can eat a credit's value, no discounting off inflated menu bases. Frequency data drives <i>internal</i> goodwill tiers and fake-complaint red-zones - never the user-visible refund itself. The same failure gets the same refund for every customer; loyalty earns extras, not justice.</li>
+                  <b>Fair, transparent recovery - the author's refund framework, designed in four layers from field data.</b> Compensation is where consumer trust is won or lost, so this isn't one policy - it's a layered system:
+          <ul>
+            <li><b>Layer 1 - the validity check.</b> Before any refund, a quality-check by the support agent: is the complaint literally valid or not? No blind refunds in either direction - and no deflection either (field entry 1: "restaurant's issue" is not an answer).</li>
+            <li><b>Layer 2 - engagement-tiered quantum.</b> Once validated, the refund amount scales with the customer's relationship to the platform: frequent users (3-4 orders a week) get 75-80% of order value instantly; lighter users (once a week) get 40-45%. The platform repays loyalty with speed and coverage, not just money.</li>
+            <li><b>Layer 3 - the fraud shield.</b> Complaint history drives a background check: frequent complainers get pattern-verified, and accounts raising fake complaints are warned and moved to a red-zone before refunds continue - so generosity to real victims never gets gamed.</li>
+            <li><b>Layer 4 - delivery mechanics.</b> Refunds land as instant app-credit at face value (or original payment method) - never as expiring coupons discounted off inflated menu bases (field entry 4).</li>
+          </ul>
+          One tension I hold honestly: my instinct says the user-visible refund for the same failure should stay equal regardless of order frequency - so Layer 2 must read as <i>speed and goodwill tiering</i>, never as justice being sold to frequent buyers. Where that line sits is a design judgment worth an A/B test.
         <li><b>Spend on the recovery surface what you spend on coupons.</b> Both giants run flawless discount machinery at checkout and starve the moment of recovery. The "for me" preference loop (diet/allergy profiles that actually filter menus) and a peak-hour honesty layer are cheap on modern stacks - unbuilt because recovery isn't priced into the org. Price it.</li>
       </ol>
       <p className="logline">
         Every recommendation traces to field evidence: (1) Swiggy's bot → 8-min human wait → deflection; (2) the
         refund-as-coupon case - 7-day validity, face value eaten by inflated menu pricing; (3) Zomato's email-only
-        channel - "discounts work, support doesn't."
+        channel - "discounts work, support doesn't." The four-layer refund framework in (2) is designed by the
+        author from those cases: validity check → engagement-tiered quantum → fraud shield → instant delivery.
       </p>
 
       <h2>7 · Build log</h2>
