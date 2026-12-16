@@ -162,11 +162,56 @@ export default function CaseStudyAIAgent() {
         my name was on it, and it opened on my phone. A tool that gets a beginner to that feeling within
         days owns the market.
       </p>
-      <h3>If I were the PM of an agent product</h3>
+      <h3>Findings at a glance</h3>
+      <p className="logline">
+        Severity is judged from one lens: a first-time, non-technical user's first weeks.
+        <b> Critical</b> = breaks trust or the ability to verify. <b>High</b> = slows every action, every
+        day. <b>Medium-high</b> = an emotional spike at exactly the wrong moment.
+      </p>
+      <table>
+        <tbody>
+          <tr><th>#</th><th>Finding</th><th>The beginner's experience</th><th>Severity</th><th>The fix (tool PM's job)</th><th>Priority</th></tr>
+          <tr>
+            <td>F1</td>
+            <td>The vocabulary wall - deploy, commit, token taught by nobody</td>
+            <td>My first hours went to decoding, not directing</td>
+            <td>High</td>
+            <td>An in-context tutorial + glossary inside the first session (my "cherry point")</td>
+            <td>P1 - quick win</td>
+          </tr>
+          <tr>
+            <td>F2</td>
+            <td>The disappearing analysis - reasoning text vanishes the moment output arrives</td>
+            <td>Watching the work built trust; watching it vanish broke it - I couldn't re-read what I had approved</td>
+            <td><b>Critical</b></td>
+            <td>A persistent, searchable log of intermediate steps, statements and changes - linked from the final output</td>
+            <td>P0 - structural</td>
+          </tr>
+          <tr>
+            <td>F3</td>
+            <td>The login wall - default deployment protection gated my public link</td>
+            <td>My felt account-risk was confirmed the moment strangers saw a login screen</td>
+            <td>Medium-high</td>
+            <td>Risk moments said in plain beginner language, with an explicit ask</td>
+            <td>P1</td>
+          </tr>
+          <tr>
+            <td>D1</td>
+            <td>Delight - the first case study deployed</td>
+            <td>One moment outweighed all friction of the 12 days</td>
+            <td>Asset - protect it</td>
+            <td>Ship quick wins early so the deploy-moment arrives in days, not weeks</td>
+            <td>P0 mindset</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>If I were the PM of an agent product - with priorities</h3>
+      <p className="logline">Each fix traces to a finding. Order matters: F2 first (trust), quick wins early so D1 arrives sooner.</p>
       <ol>
-        <li><b>Persist the intermediate work.</b> Never delete reasoning text a user is reading mid-stream - keep a searchable log of every step, statement and change, linked from the final output.</li>
-        <li><b>A beginner map for the vocabulary.</b> A quick in-context tutorial (my "cherry point") that teaches deploy, commit, token inside the first session - not buried in docs nobody opens.</li>
-        <li><b>Make risk moments explicit.</b> When accounts, money or public access are involved - like deployment-protection defaults - say it in plain beginner language and ask, don't gate silently.</li>
+        <li><b>P0 - Persist the intermediate work (fixes F2). What:</b> an append-only, searchable stream of the agent's steps, statements and changes - kept forever, linked from the final output. <b>Why:</b> my dilemma loop - the one window into what the agent did closed exactly when I tried to verify it. <b>Principle:</b> intermediate work is a feature, not a log to purge. Receipts, not a disappearing act.</li>
+        <li><b>P1 - A beginner map for the vocabulary (fixes F1). What:</b> a quick in-context tutorial in the first session - deploy, commit, token - with a permanent glossary one click away. <b>Why:</b> my "cherry point"; until day 2 I was decoding when I should have been directing. <b>Effort:</b> the cheapest of the three, and it upgrades every beginner's first hours.</li>
+        <li><b>P1 - Make risk moments explicit (fixes F3). What:</b> when accounts, money or public access are involved - like deployment-protection defaults - say so in plain beginner language and ask, don't gate silently. <b>Why:</b> my "login wall" fear confirmed itself the day my public link showed strangers a login screen.</li>
       </ol>
 
       <h2>6 · What this means for the PM role</h2>
