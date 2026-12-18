@@ -266,7 +266,7 @@ export default function Home() {
               <li>
                 <b>Toolkit</b>
                 <br />
-                PRD authorship - SQL - teardown method
+                PRD authorship - teardown method
               </li>
             </ul>
           </div>
