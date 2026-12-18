@@ -16,6 +16,12 @@ export default function CaseStudyAIAgent() {
         build and deploy a public product portfolio end to end. This case study documents what happened,
         including the honest parts.
       </p>
+      <p className="logline">
+        Prefer watching? My 1-minute intro video:{" "}
+        <a href="https://youtube.com/shorts/5aVE0wi2Jds" target="_blank" rel="noopener noreferrer">
+          youtube.com/shorts/5aVE0wi2Jds
+        </a>
+      </p>
 
       <h2>TL;DR</h2>
       <table>

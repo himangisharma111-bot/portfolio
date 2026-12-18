@@ -1,3 +1,5 @@
+import IntroVideo from "./components/IntroVideo";
+
 export default function Home() {
   return (
     <>
@@ -24,6 +26,16 @@ export default function Home() {
           </a>
         </div>
       </header>
+
+      <section id="video">
+        <div className="wrap">
+          <div className="section-head">
+            <h2>1-minute intro</h2>
+            <span className="section-sub">Who I am, in my own voice - recorded after the build</span>
+          </div>
+          <IntroVideo />
+        </div>
+      </section>
 
       <section id="work">
         <div className="wrap">
