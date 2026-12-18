@@ -95,12 +95,6 @@ export default function Home() {
                 Read the case study →
               </a>
             </div>
-
-            <div className="card ghost-card">
-              <span className="badge soon">Coming</span>
-              <h3>SQL product analytics</h3>
-              <p>Funnel, retention and cohort analysis on a real e-commerce dataset - written like a PM, not an analyst.</p>
-            </div>
           </div>
         </div>
       </section>
@@ -133,7 +127,7 @@ export default function Home() {
             </div>
 
             <div className="card">
-              <span className="badge soon">Building toward - stated openly</span>
+              <span className="badge soon">Building toward - current learning plan</span>
               <h3 style={{ fontSize: "17px", margin: "10px 0 14px" }}>Modeled on the PM job specs I'm targeting</h3>
               <div className="meta">
                 <span className="chip">Scrum / Agile ceremonies</span>
@@ -150,10 +144,9 @@ export default function Home() {
 
           <div className="card" style={{ marginTop: "20px" }}>
             <p style={{ color: "var(--muted)", fontSize: "15px" }}>
-              <b>Why two rows, honestly:</b> the case studies above prove the thinking - so the first row
-              isn't a claim, it's a link to evidence. The second row is tooling I'm picking up as part of
-              the same public program, listed as a learning plan rather than assumed knowledge. A PM job
-              needs both; faking either is how junior portfolios die in round two.
+              <b>How the rows connect:</b> row one is proven - every chip traces to shipped work above.
+              Row two is my learning plan: I add a chip only after I've genuinely used it, so this list
+              stays honest rather than impressive.
             </p>
           </div>
         </div>
@@ -256,14 +249,19 @@ export default function Home() {
                 Allen Career Institute
               </li>
               <li>
-                <b>Shipped</b>
+                <b>Case study #1</b>
                 <br />
-                Recall - researched, prototyped, deployed (case study #1)
+                Recall - researched, prototyped, deployed (verdict: GO, PRD signed off)
               </li>
               <li>
-                <b>In the field</b>
+                <b>Case study #2</b>
                 <br />
-                Swiggy vs Zomato - comparative teardown (case study #2)
+                Swiggy vs Zomato - comparative teardown, published
+              </li>
+              <li>
+                <b>Case study #3</b>
+                <br />
+                Shipping with an AI agent - tool review published
               </li>
               <li>
                 <b>Toolkit</b>
